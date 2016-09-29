@@ -6,6 +6,7 @@
 |Forteza Ocaña Nicolas Martin|nicofo|dissenyador|
 |Garrido Garrido Sergio|sgarriga10|dissenyador|
 |González Alén Víctor Manuel|vmganela|dissenyador|
+|Ortega Ortega Alvaro||dissenyador|
 
 ### TEAM B. Game Logic, Game Design and Map Design (attending Wednesday's class!)
 | Name          | user           | rol  |
@@ -14,13 +15,11 @@
 |Dempere Guillermo German|nerucius|programmer|
 |Larrea Argudo Danny|dannylarrea|programmer|
 |Diaz Planas Sergi|sdiaz7|programmer|
-
-
-|Ortega Ortega Alvaro||dissenyador|
-|Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari|
 |Gonzalez Fernandez Marc|kazusaki1|programmer|
+|Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari|
 
-### TEAM C. User Xperience
+
+### TEAM C. User Xperience (dimecres)
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 |Renom Vilardell Sergi|sergirenom|dissenyador|
