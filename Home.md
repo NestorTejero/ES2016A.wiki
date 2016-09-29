@@ -1,3 +1,5 @@
+## [Track of sessions: goals and todos](https://en.m.wikipedia.org/wiki/Tower_defense)
+
 # Tower defense game
 
 Let's make the Estàtua de Colon de la UB be the tower to defense!
