@@ -1,4 +1,4 @@
-## [Track of sessions: goals and todos](https://en.m.wikipedia.org/wiki/Tower_defense)
+## [Track of sessions: goals and to-dos](Sessions)
 
 # Tower defense game
 
