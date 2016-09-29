@@ -6,7 +6,7 @@
 |Forteza Ocaña Nicolas Martin|nicofo|dissenyador|
 |Garrido Garrido Sergio|sgarriga10|dissenyador|
 |González Alén Víctor Manuel|vmganela|dissenyador|
-|Ortega Ortega Alvaro||dissenyador|
+|Ortega Ortega Alvaro|aoflus|dissenyador|
 
 ### TEAM B. Game Logic, Game Design and Map Design (attending Wednesday's class!)
 | Name          | user           | rol  |
