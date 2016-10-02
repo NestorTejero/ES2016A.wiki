@@ -1,4 +1,14 @@
-### TEAM A. Models: building and characters
+# TEAM A
+## Models: building and characters
+
+###Tasques:
+* Crear, Modelar, Animar tots els personatges, els edificis i d'altres objectes.
+* Col·locar efectes visuals i so.
+
+###Condicions de Finalització:
+* Personatges, edificis i d'altres objectes completament integrables en el MAPA.
+* Animacions fluïdes, integrables amb el JOC.
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 |Arenas Ferriz Carlos|charlyhook|dissenyador|
@@ -8,7 +18,24 @@
 |González Alén Víctor Manuel|vmganela|dissenyador|
 |Ortega Ortega Alvaro|aoflus|dissenyador|
 
-### TEAM B. Game Logic, Game Design and Map Design (attending Wednesday's class!)
+# TEAM B
+## Game Logic, Game Design and Map Design
+###Tasques:
+* Estructurar el codi
+* Instanciar el joc, col·locar atributs inicials, instanciar les classes (camera, món...).
+* Crear API per al MAPA.
+* Crear API del control de càmera.
+* Disseny del MAPA
+* Implementació del MAPA.
+* Disseny d'estratègies del JOC.
+* Disseny IA enèmics.
+* Establir diferents graus de dificultat pel joc.
+
+###Condicions de Finalització:
+* Codi 100% funcional, sense bugs.
+* Moviment de cámera fluïd, sense bugs.
+* Dificultat del joc adequada.
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 |Mier Pons Aitor|eslizon13|dissenyador|
@@ -18,8 +45,26 @@
 |Gonzalez Fernandez Marc|kazusaki1|programmer|
 |Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari|
 
+# TEAM C (ve a classe els dimecres)
+## User Xperience
 
-### TEAM C. User Xperience (dimecres)
+###Tasques:
+* Il·luminació de l'escena.
+* Programar menús contextuals (minimaps) i opcions del joc.
+* Incorporar so en pantalles de menús.
+* Dissenyar Interfície de l'usuari (HUD).
+* Dissenyar Menú inicial. Programar Menú inicial.
+* Actualitzar valors objectes i  HUD.
+* Disseny so ambient del joc.
+* Programar Interficie de l'usuari sobre tropes del jugador.
+* Programar moviment tropes del jugador
+* Implementar moviments tropes enemigues.
+
+###Condicions de Finalització:
+* Codi 100% funcional, sense bugs.
+* Interfícies d'usuari àgils, sense bugs.
+* Moviments personatges fluïds, sense bugs.
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 |Renom Vilardell Sergi|sergirenom|dissenyador|
