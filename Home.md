@@ -4,8 +4,9 @@
 
 Let's make the Estàtua de Colon de la UB be the tower to defense!
 
-- [Project Teams](Project Teams)
-- [Product backlog](Product backlog)
+* [Project Teams](Project Teams)
+* [Product backlog](Product backlog)
+* [Design notes](Design notes)
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
