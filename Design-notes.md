@@ -21,4 +21,4 @@ By Order of priority:
 3. ...
 
 #### Building
-1. Colombus M
+1. Colombus Monument
