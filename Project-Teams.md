@@ -45,8 +45,8 @@
 |Gonzalez Fernandez Marc|kazusaki1|programmer|
 |Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari|
 
-# TEAM C (ve a classe els dimecres)
-## User Xperience
+# TEAM C
+## User Xperience (ve a classe els dimecres)
 
 ###Tasques:
 * Il·luminació de l'escena.
