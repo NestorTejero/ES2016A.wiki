@@ -17,5 +17,26 @@ Scrum master: Arenas Ferriz Carlos
 # TEAM B
 Scrum master: Mier Pons Aitor
 
+## Epics
+* \#1 As a player I want to place entities in order to beat the enemy entities. TEAMS A, B
+* \#2 As a player I want some important entity to defend as a main objective.
+* \#3 As a Game Designer I want to have different resources to create new entities.
+* \#4 As a Game Designer I want several maps of different difficulty.
+* \#5 As a Game Designer I want several units of different skills.
+* \#6 As a player I want to play against another player in local play.
+* \#7 As a player I want to play against another player in a lan.
+* \#8 As a Game Designer I want to have several paths to go through the player tower.
+* \#9 As a Player, I want to select a map, and have enemies spawn and go towards the Player.
+
+## Sprint 1 Task Backlog
+- \#1.1 Create a *Tower* prefab with basic tower atributes (range, damage, attack speed...). *6 hours*
+- \#1.2 Create a *Projectile* prefab which will be used by towers. *4 hours*
+- \#1.3 Create an *Enemy* prefab, and make it advance towards the Player. *4 hours*
+- \#2.1 Create a *_____* prefab, which defines how the entity that the player defends behaves (health, etc) *4 hours*
+- \#3.1 Create a *Player* prefab, encapsulating all player stats, including but not limited to score, resource points. *4 hours*
+- \#4.2 Create a basic map on a Scene and integrate other entities. *8 hours*
+- \#4.2 Investigate AI Pathfinding and map limits. *8 hours*
+- \#9.1 Make Enemies walk towards the Player
+
 # TEAM C
 Scrum master: Renom Vilardell Sergi
