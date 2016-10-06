@@ -12,10 +12,10 @@
 - Càmera: Es vol veure una càmera isomètrica que enfoqui la torre contínuament.
 
 # TEAM A
-Scrum master: -
+Scrum master: Arenas Ferriz Carlos
 
 # TEAM B
-Scrum master: -
+Scrum master: Mier Pons Aitor
 
 # TEAM C
-Scrum master: -
+Scrum master: Renom Vilardell Sergi
