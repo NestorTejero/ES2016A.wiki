@@ -1,4 +1,4 @@
-# Què volem per l'Sprint 1?
+# Què volem per l'Sprint 1? Idees
 
 - Un menú per poder elegir característiques de la partida.
 - Començar a jugar.
