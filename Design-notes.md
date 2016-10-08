@@ -12,13 +12,15 @@ Game based Tower Defense. In our case, the [tower defense](https://en.wikipedia.
 #### Attackers
 By Order of priority:
 
-1. Tourists
-2. Cruises
+1. Dinasours
+2. Neanderthals
 
 #### Attackers weapons:
-1. Photo cameras
-2. Bicycles
-3. ...
+1. Stones
+2. ...
 
 #### Building
 1. Colombus Monument
+
+### Map
+Barcelona back in the Prehistoric ages
