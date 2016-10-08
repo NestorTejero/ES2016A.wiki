@@ -24,3 +24,20 @@ By Order of priority:
 
 ### Map
 Barcelona back in the Prehistoric ages
+
+### How it works
+- There are two teams.
+- The player can decide what team he wants to play with.
+- The aim of the player is to protect himself from the attack of the enemy. This means keeping alive as long as possible.
+- The aim of the enemy is to attack and destroy the player.
+- The player protects himself by placing little towers that shoot the enemies.
+  - These towers can be created when the player has enough credit.
+  - These towers automatically shoot those enemies passing by.
+  - These towers can be destroyed by the enemies.
+- The player protects himself by shooting from the main tower.
+- The player gets coins from shooting the enemy.
+- These coins can be used to repair towers and to place new ones.
+- Coins are also earned by surviving a "screen" by an amount of time (one minute or so).
+- Every time a screen finishes, if the player is still alive he has time to use the coins to do reparations and to place little towers.
+- While playing in a given screen, the player can also use the coins to do reparations and to place little towers, but the enemies are attacking in the meanwhile.
+- Once an enemy escapes from all the little towers and gets into the Estàtua de Colom, it hits it. The tower, then, gets lower. Every time this happens, the tower is closer and closer to the ground. When the tower is in the ground, the player has lost.
