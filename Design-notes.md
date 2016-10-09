@@ -30,10 +30,13 @@ Barcelona back in the Prehistoric ages
 - The player can decide what team he wants to play with.
 - The aim of the player is to protect himself from the attack of the enemy. This means keeping alive as long as possible.
 - The aim of the enemy is to attack and destroy the player.
+  - The enemy is programmed with some IA.
 - The player protects himself by placing little towers that shoot the enemies.
   - These towers can be created when the player has enough credit.
   - These towers automatically shoot those enemies passing by.
   - These towers can be destroyed by the enemies.
+  - These towers are placed with the mouse.
+  - These towers are pre-configured: whenever an enemy is close enough, they will shoot. So they work automatically without no need of intervention by the player.
 - The player protects himself by shooting from the main tower.
 - The player gets coins from shooting the enemy.
 - These coins can be used to repair towers and to place new ones.
