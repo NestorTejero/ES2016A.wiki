@@ -1,9 +1,6 @@
 #Design notes about the Video Game
 
-## Video Game Title:
-To be defined
-
-## Video Game Development Name:
+## Video Game Name:
 To be defined
 
 ## Theme:
