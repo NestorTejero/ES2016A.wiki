@@ -1,9 +1,9 @@
 #Design notes about the Video Game
 
-## Video Game Name:
+## Video Game Name
 To be defined
 
-## Theme:
+## Theme
 Game based Tower Defense. In our case, the [tower defense](https://en.wikipedia.org/wiki/Tower_defense) is the building [Colombus Monument](https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona), at the very end of Ramblas, Barcelona.
 
 #### Attackers
@@ -12,7 +12,7 @@ By Order of priority:
 1. Dinasours
 2. Neanderthals
 
-#### Attackers weapons:
+#### Attackers weapons
 1. Stones
 2. ...
 
@@ -28,6 +28,8 @@ Barcelona back in the Prehistoric ages
 - The aim of the player is to protect himself from the attack of the enemy. This means keeping alive as long as possible.
 - The aim of the enemy is to attack and destroy the player.
   - The enemy is programmed with some IA.
+  - The enemy has to follow the paths in the map.
+- Once an enemy escapes from all the little towers and gets into the Estàtua de Colom, it hits it. The tower, then, gets lower. Every time this happens, the tower is closer and closer to the ground. When the tower is in the ground, the player has lost.
 - The player protects himself by placing little towers that shoot the enemies.
   - These towers can be created when the player has enough credit.
   - These towers automatically shoot those enemies passing by.
@@ -40,4 +42,3 @@ Barcelona back in the Prehistoric ages
 - Coins are also earned by surviving a "screen" by an amount of time (one minute or so).
 - Every time a screen finishes, if the player is still alive he has some time to use the coins to do reparations and to place little towers.
 - While playing in a given screen, the player can also use the coins to do reparations and to place little towers, but the enemies are attacking in the meanwhile.
-- Once an enemy escapes from all the little towers and gets into the Estàtua de Colom, it hits it. The tower, then, gets lower. Every time this happens, the tower is closer and closer to the ground. When the tower is in the ground, the player has lost.
