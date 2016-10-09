@@ -22,7 +22,7 @@ By Order of priority:
 ### Map
 Barcelona back in the Prehistoric ages
 
-### How it works
+### How to play
 - There are two teams.
 - The player can decide what team he wants to play with.
 - The aim of the player is to protect himself from the attack of the enemy. This means keeping alive as long as possible.
