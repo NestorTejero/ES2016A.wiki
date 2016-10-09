@@ -29,15 +29,15 @@ Barcelona back in the Prehistoric ages
 - The aim of the enemy is to attack and destroy the player.
   - The enemy is programmed with some IA.
   - The enemy has to follow the paths in the map.
-- Once an enemy escapes from all the little towers and gets into the Estàtua de Colom, it hits it. The tower, then, gets lower. Every time this happens, the tower is closer and closer to the ground. When the tower is in the ground, the player has lost.
 - The player protects himself by placing little towers that shoot the enemies.
   - These towers can be created when the player has enough credit.
   - These towers automatically shoot those enemies passing by.
   - These towers can be destroyed by the enemies.
   - These towers are placed with the mouse.
   - These towers are pre-configured: whenever an enemy is close enough, they will shoot. So they work automatically without no need of intervention by the player.
+- Once an enemy escapes from all the little towers and gets into the Estàtua de Colom, it hits it. The tower, then, gets lower. Every time this happens, the tower is closer and closer to the ground. When the tower is in the ground, the player has lost.
 - The player protects himself by shooting from the main tower.
-- The player gets coins from shooting the enemy.
+- The player gets coins from shooting and killing the enemy.
 - These coins can be used to repair towers and to place new ones.
 - Coins are also earned by surviving a "screen" by an amount of time (one minute or so).
 - Every time a screen finishes, if the player is still alive he has some time to use the coins to do reparations and to place little towers.
