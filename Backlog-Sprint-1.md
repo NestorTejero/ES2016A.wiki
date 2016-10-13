@@ -50,7 +50,7 @@ Scrum master: Mier Pons Aitor
 - \#1.1 Create a *Tower* prefab with basic tower atributes (range, damage, attack speed...). *6 hours*
 - \#1.2 Create a *Projectile* prefab which will be used by towers. *4 hours*
 - \#1.3 Create an *Enemy* prefab, and make it advance towards the Player. *4 hours*
-- \#2.1 Create a *_____* prefab, which defines how the entity that the player defends behaves (health, etc) *4 hours*
+- \#2.1 Create a *Home* prefab, which defines how the entity that the player defends behaves (health, etc) *4 hours*
 - \#3.1 Create a *Player* prefab, encapsulating all player stats, including but not limited to score, resource points. *4 hours*
 - \#4.2 Create a basic map on a Scene and integrate other entities. *8 hours*
 - \#4.2 Investigate AI Pathfinding and map limits. *8 hours*
