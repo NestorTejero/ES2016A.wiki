@@ -47,14 +47,16 @@ Scrum master: Mier Pons Aitor
 * \#9 As a Player, I want to select a map, and have enemies spawn and go towards the Player.
 
 ## Sprint 1 Task Backlog
-- \#1.1 Create a *Tower* prefab with basic tower atributes (range, damage, attack speed...). *6 hours*
-- \#1.2 Create a *Projectile* prefab which will be used by towers. *4 hours*
-- \#1.3 Create an *Enemy* prefab, and make it advance towards the Player. *4 hours*
-- \#2.1 Create a *Home* prefab, which defines how the entity that the player defends behaves (health, etc) *4 hours*
-- \#3.1 Create a *Player* prefab, encapsulating all player stats, including but not limited to score, resource points. *4 hours*
-- \#4.2 Create a basic map on a Scene and integrate other entities. *8 hours*
-- \#4.2 Investigate AI Pathfinding and map limits. *8 hours*
-- \#9.1 Make Enemies walk towards the Player
+- [#21](../issues/21) Investigate AI Pathfinding and map limits. *8 hours*
+- [#22](../issues/22) Design tower placement method.
+- [#23](../issues/23) Create a *Tower* prefab with basic tower atributes (range, damage, attack speed...). *6 hours*
+- [#24](../issues/24) Create an *Enemy* prefab, and make it advance towards the Player. *4 hours*
+- [#25](../issues/25) Create a *Home* prefab, which defines how the entity that the player defends behaves (health, etc) *4 hours*
+- [#27](../issues/27) Create a *Projectile* prefab which will be used by towers. *4 hours*
+- [#28](../issues/28) Make Enemies walk towards the Player. 
+- [#29](../issues/29) Create a *Player* prefab, encapsulating all player stats, including but not limited to score, resource points. *4 hours*
+- [#30](../issues/30) Create a basic map on a Scene and integrate other entities. *8 hours*
+- [#31](../issues/31) Create spawn zone for enemies.
 
 # TEAM C
 Scrum master: Renom Vilardell Sergi
