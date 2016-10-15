@@ -68,3 +68,10 @@ Scrum master: Renom Vilardell Sergi
 * \#4 As a player I want to receive feedback when interactions occur in the game.
 
 ## Sprint 1 Task Backlog
+
+- [#37](../issues/37) Creating the space where levels images will be displayed TeamC.
+- [#36](../issues/36) Creating the lower hud space.
+- [#35](../issues/35) Creating the hud space where avatar will be placed.
+- [#34](../issues/34) Crear base para interfaz de juego.
+- [#33](../issues/33) Assembly the menu with loading screen for initial menu
+
