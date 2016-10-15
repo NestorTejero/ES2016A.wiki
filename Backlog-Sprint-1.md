@@ -69,6 +69,7 @@ Scrum master: Renom Vilardell Sergi
 
 ## Sprint 1 Task Backlog
 
+- [#32](../issues/32) Make a "Loading Screen" for the game
 - [#33](../issues/33) Assembly the menu with loading screen for initial menu
 - [#34](../issues/34) Crear base para interfaz de juego.
 - [#35](../issues/35) Creating the hud space where avatar will be placed.
