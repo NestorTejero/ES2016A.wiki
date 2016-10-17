@@ -57,6 +57,7 @@ Scrum master: Mier Pons Aitor
 - [#29](../issues/29) Create a *Player* prefab, encapsulating all player stats, including but not limited to score, resource points. *4 hours*
 - [#30](../issues/30) Create a basic map on a Scene and integrate other entities. *8 hours*
 - [#31](../issues/31) Create spawn zone for enemies.
+- [#43](../issues/43) Create a timer for control the waves.
 
 # TEAM C
 Scrum master: Renom Vilardell Sergi
