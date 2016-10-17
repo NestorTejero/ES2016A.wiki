@@ -76,7 +76,7 @@ Scrum master: Renom Vilardell Sergi
 - [#35](../issues/35) Creating the hud space where avatar will be placed.
 - [#36](../issues/36) Creating the lower hud space.
 - [#37](../issues/37) Creating the space where levels images will be displayed TeamC.
-
+- [#44](../issues/44) Diseñar/crear fondo del menú
 
 
 
