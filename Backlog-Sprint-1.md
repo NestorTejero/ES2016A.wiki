@@ -94,8 +94,14 @@ Scrum master: Renom Vilardell Sergi
 - [#35](../issues/35) Creating the hud space where avatar will be placed.
 - [#36](../issues/36) Creating the lower hud space.
 - [#37](../issues/37) Creating the space where levels images will be displayed TeamC.
+- [#38](../issues/38) Diseñar el espacio superior del HUD
+- [#39](../issues/39) Diseñar imágenes necesarias para representar la vida
+- [#40](../issues/40) Diseñar las imágnes necesarias para representar los créditos del jugador
+- [#41](../issues/41)Diseñar las imágenes necesarias para representar el tiempo de la partida
+- [#42](../issues/37)Integrar el diseño del hud de ventana
 - [#44](../issues/44) Diseñar/crear fondo del menú
 - [#45](../issues/45) Diseño menú de opciones de jugabilidad TeamC
+- [#46](../issues/46) Assembly the Loading Screen into the Main Menu
 
 
 
