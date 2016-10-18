@@ -32,6 +32,24 @@ Pot ajudar-vos editar la pàgina de _Product backlog_ creant una subsecció per 
 # TEAM A
 Scrum master: Arenas Ferriz Carlos
 
+## Epics
+* \#1 Crear torretes
+* \#2 Crear personatges
+* \#3 Crear montura
+* \#4 Pintar la textura de les torretes
+* \#5 Pintar la textura dels personatges
+* \#6 Pintar la textura de la montura
+
+## Sprint 1 Task Backlog
+- [#15](../issues/15) Crear diseño del modelo de Torreta *8 hours*
+- [#16](../issues/16) Crear diseño del modelo de Torreta *8 hours*
+- [#17](../issues/17) Crear diseño de personaje Cavernicola *8 hours*
+- [#18](../issues/18) Crear diseño de torreta final *8 hours*
+- [#19](../issues/19) Crear diseño de personaje cavernicola básico *8 hours*
+- [#20](../issues/20) Crear diseño de montura *8 hours*
+
+ 
+
 # TEAM B
 Scrum master: Mier Pons Aitor
 
