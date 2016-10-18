@@ -9,14 +9,14 @@
 * Personatges, edificis i d'altres objectes completament integrables en el MAPA.
 * Animacions fluïdes, integrables amb el JOC.
 
-| Name          | user           | rol  |
-| ------------- |:-------------:| :-----:|
-|Arenas Ferriz Carlos|charlyhook|dissenyador|
-|Garcia Pol|ezendirak|dissenyador|
-|Forteza Ocaña Nicolas Martin|nicofo|dissenyador|
-|Garrido Garrido Sergio|sgarriga10|dissenyador|
-|González Alén Víctor Manuel|vmganela|dissenyador|
-|Ortega Ortega Alvaro|aoflus|dissenyador|
+| Name          | user           | rol  | slack user |
+| ------------- |:-------------:|:-----:|:-----:|
+|Arenas Ferriz Carlos|charlyhook|dissenyador||
+|Garcia Pol|ezendirak|dissenyador||
+|Forteza Ocaña Nicolas Martin|nicofo|dissenyador||
+|Garrido Garrido Sergio|sgarriga10|dissenyador||
+|González Alén Víctor Manuel|vmganela|dissenyador||
+|Ortega Ortega Alvaro|aoflus|dissenyador||
 
 # TEAM B
 ## Game Logic, Game Design and Map Design
@@ -36,14 +36,14 @@
 * Moviment de cámera fluïd, sense bugs.
 * Dificultat del joc adequada.
 
-| Name          | user           | rol  |
-| ------------- |:-------------:| :-----:|
-|Mier Pons Aitor|eslizon13|dissenyador|
-|Dempere Guillermo German|nerucius|programmer|
-|Larrea Argudo Danny|dannylarrea|programmer|
-|Diaz Planas Sergi|sdiaz7|programmer|
-|Gonzalez Fernandez Marc|kazusaki1|programmer|
-|Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari|
+| Name          | user           | rol  | slack user |
+| ------------- |:-------------:|:-----:|:-----:|
+|Mier Pons Aitor|eslizon13|dissenyador||
+|Dempere Guillermo German|nerucius|programmer||
+|Larrea Argudo Danny|dannylarrea|programmer||
+|Diaz Planas Sergi|sdiaz7|programmer||
+|Gonzalez Fernandez Marc|kazusaki1|programmer||
+|Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari||
 
 # TEAM C
 ## User Xperience (ve a classe els dimecres)
@@ -65,11 +65,11 @@
 * Interfícies d'usuari àgils, sense bugs.
 * Moviments personatges fluïds, sense bugs.
 
-| Name          | user           | rol  |
-| ------------- |:-------------:| :-----:|
-|Renom Vilardell Sergi|sergirenom|dissenyador|
-|Rodriguez Yarza Alex|alexroyar|dissenyador|
-|Llorente Pineda Edgar|edgarllorente|programmer|
-|Armas Ayala Davis Yoel|wj127|dissenyador|
-|Gómez Buisan Raúl|raulgb|dissenyador|
-|Miralles Yataco Enrique Alonso|emiralles|programmer|
+| Name          | user           | rol  | slack user |
+| ------------- |:-------------:|:-----:|:-----:|
+|Renom Vilardell Sergi|sergirenom|dissenyador||
+|Rodriguez Yarza Alex|alexroyar|dissenyador||
+|Llorente Pineda Edgar|edgarllorente|programmer||
+|Armas Ayala Davis Yoel|wj127|dissenyador||
+|Gómez Buisan Raúl|raulgb|dissenyador||
+|Miralles Yataco Enrique Alonso|emiralles|programmer||
