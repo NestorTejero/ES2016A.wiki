@@ -80,13 +80,9 @@ Scrum master: Mier Pons Aitor
 # TEAM C
 Scrum master: Renom Vilardell Sergi
 
-## Epics
-* \#1 As a player I want a welcome menu.
-* \#2 As a player I want a HUD display to see my team status.
-* \#3 As a player I want listen to music while I am playing.
-* \#4 As a player I want to receive feedback when interactions occur in the game.
-
 ## Sprint 1 Task Backlog
+
+#4 As a player I want a HUD display to see my team status.
 
 - [#32](../issues/32) Make a "Loading Screen" for the game
 - [#33](../issues/33) Assembly the menu with loading screen for initial menu
