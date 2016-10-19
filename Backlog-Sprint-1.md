@@ -82,19 +82,21 @@ Scrum master: Renom Vilardell Sergi
 
 ## Sprint 1 Task Backlog
 
-**4 As a player I want a HUD display to see my team status**
+**Story 4: As a player I want a HUD display to see my team status**
 
-- [#32](../issues/32) Make a "Loading Screen" for the game
-- [#33](../issues/33) Assembly the menu with loading screen for initial menu
 - [#34](../issues/34) Crear base para interfaz de juego.
 - [#35](../issues/35) Creating the hud space where avatar will be placed.
 - [#36](../issues/36) Creating the lower hud space.
-- [#37](../issues/37) Creating the space where levels images will be displayed TeamC.
+- [#37](../issues/37) Creating the space where levels images will be displayed Team C.
 - [#38](../issues/38) Diseñar el espacio superior del HUD
 - [#39](../issues/39) Diseñar imágenes necesarias para representar la vida
 - [#40](../issues/40) Diseñar las imágnes necesarias para representar los créditos del jugador
 - [#41](../issues/41)Diseñar las imágenes necesarias para representar el tiempo de la partida
 - [#42](../issues/37)Integrar el diseño del hud de ventana
+
+**Story: As a player I want a welcome menu**
+- [#32](../issues/32) Make a "Loading Screen" for the game
+- [#33](../issues/33) Assembly the menu with loading screen for initial menu
 - [#44](../issues/44) Diseñar/crear fondo del menú
 - [#45](../issues/45) Diseño menú de opciones de jugabilidad TeamC
 - [#46](../issues/46) Assembly the Loading Screen into the Main Menu
