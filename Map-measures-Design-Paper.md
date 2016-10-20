@@ -2,6 +2,8 @@
 
 This page will define measurement guidelines for model and map designers to keep object sizes consistent across all models.
 
+**_NOTE:_ For Blender users: [https://wiki.blender.org/index.php/User:Fade/Doc:2.6/Manual/3D_interaction/Transform_Control/Reset_Object_Transformations](Always apply object transform in Blender) _before_ exporting.**
+
 **_NOTE:_ All measures are subject to change**
 
 ## *Map* Measurements
