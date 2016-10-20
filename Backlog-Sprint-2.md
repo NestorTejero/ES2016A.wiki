@@ -2,7 +2,7 @@
 Scrum master: Garcia Pol
 
 # Team B
-Scrum master: Dempere Guillermo German
+Scrum master: Gonzalez Trastoy Alfred
 
 # Team C
 Scrum master: Rodriguez Yarza Alex
