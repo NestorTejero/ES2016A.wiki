@@ -1,0 +1,21 @@
+# Game Measurements
+
+This page will define measurement guidelines for model and map designers to keep object sizes consistent across all models.
+
+**_NOTE:_ All measures are subject to change**
+
+## *Map* Measurements
+
+| Area          | Measure       |
+|---------------|---------------|
+|Play Area      | 100m x 100m   |
+|Total Map Area | 150m x 150m (minimun) |
+
+## *Units* Measurements
+
+| Entity        | Measure               |
+|---------------|-----------------------|
+|Home Tower     | 8m x 8m x 12m (aprox) |
+|Attack Tower   | 8m x 8m x 10m (max)   |
+|Enemies        | 2m x 2m x 2m (min)    |
+|Projectiles    | 1m x 1m x 1m (min)    |
