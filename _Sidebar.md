@@ -5,3 +5,4 @@
  - [TEAM C: User Xperience](Project%20Teams#team-c)
 - [Product backlog](Product backlog)
  - [Backlog Sprint 1](Backlog-Sprint-1)
+ - [Backlog Sprint 2](Backlog-Sprint-2)
