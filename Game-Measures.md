@@ -1,4 +1,4 @@
-This page will define measurement guidelines for model and map designers to keep object sizes consistent across all models.
+This page will define measurement guidelines for model and map designers to keep object sizes consistent across all models. Designers are allowed to take artistic licenses that deviate from the established measurements by a certain ammount, but should stick to the standard sizes for most models.
 
 **_NOTE:_ For Blender users: [Always apply object transform in Blender (Ctrl+A)](https://wiki.blender.org/index.php/User:Fade/Doc:2.6/Manual/3D_interaction/Transform_Control/Reset_Object_Transformations) _before_ exporting.**
 
