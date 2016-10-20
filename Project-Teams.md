@@ -71,5 +71,5 @@
 |Rodriguez Yarza Alex|alexroyar|dissenyador||alexroyar
 |Llorente Pineda Edgar|edgarllorente|programmer||
 |Armas Ayala Davis Yoel|wj127|dissenyador||
-|Gómez Buisan Raúl|raulgb|dissenyador||
+|Gómez Buisan Raúl|raulgb|dissenyador|@raulgb||
 |Miralles Yataco Enrique Alonso|emiralles|programmer||
