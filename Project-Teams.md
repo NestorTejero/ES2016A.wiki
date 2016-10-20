@@ -38,7 +38,7 @@
 
 | Name          | user           | rol  | slack user |
 | ------------- |:-------------:|:-----:|:-----:|
-|Mier Pons Aitor|eslizon13|dissenyador||
+|Mier Pons Aitor|eslizon13|dissenyador||aitoremepe
 |Dempere Guillermo German|nerucius|programmer||
 |Larrea Argudo Danny|dannylarrea|programmer|dannylarrea|
 |Diaz Planas Sergi|sdiaz7|programmer|sdiaz7|
