@@ -2,7 +2,9 @@
 
 This page will define measurement guidelines for model and map designers to keep object sizes consistent across all models.
 
-**_NOTE:_ For Blender users: [Always apply object transform in Blender (Ctrl+A) ](https://wiki.blender.org/index.php/User:Fade/Doc:2.6/Manual/3D_interaction/Transform_Control/Reset_Object_Transformations) _before_ exporting.**
+**_NOTE:_ For Blender users: [Always apply object transform in Blender (Ctrl+A)](https://wiki.blender.org/index.php/User:Fade/Doc:2.6/Manual/3D_interaction/Transform_Control/Reset_Object_Transformations) _before_ exporting.**
+
+**_NOTE:_ For Blender users: [Setup Blender to use _METERS_ for every model](https://wiki.blender.org/index.php/User:Rayek/Doc:2.6/Manual/Interface/Units). Unity internally uses the MKS metric system for distance, velocity, time etc.**
 
 **_NOTE:_ All measures are subject to change**
 
