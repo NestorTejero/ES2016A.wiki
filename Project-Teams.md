@@ -67,7 +67,7 @@
 
 | Name          | user           | rol  | slack user |
 | ------------- |:-------------:|:-----:|:-----:|
-|Renom Vilardell Sergi|sergirenom|dissenyador||
+|Renom Vilardell Sergi|sergirenom|dissenyador|@sergirenom||
 |Rodriguez Yarza Alex|alexroyar|dissenyador|alexroyar||
 |Llorente Pineda Edgar|edgarllorente|programmer||
 |Armas Ayala Davis Yoel|wj127|dissenyador||
