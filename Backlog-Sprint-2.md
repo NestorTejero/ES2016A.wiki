@@ -7,6 +7,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - Redefine size of elements (terrain, enemies, towers, etc.)
 - Implement models/textures with scene
 - Interaction between *Projectil*, *Enemy* and *Home*
+    - Collision damage, speed, etc.
 - HUD functionality
 - Select *Tower* firing mode
 - *Enemy* collision with *Tower* and *Terrain* and implement AI Pathfinding 
