@@ -8,6 +8,8 @@ Scrum master: Gonzalez Trastoy Alfred
 - Implement models/textures with scene
 - Interaction between *Projectil*, *Enemy* and *Home*
 - HUD functionality
+- Select *Tower* firing mode
+- *Enemy* collision with *Tower* and *Terrain* and implement AI Pathfinding 
 * \#1.1 *Tower* placement collision with terrain
 * \#5.1 Variety of different *Tower*
 
