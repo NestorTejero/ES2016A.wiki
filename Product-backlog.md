@@ -1,7 +1,7 @@
 * \#1 As a player I want to place units in order to beat the enemy units. TEAMS A, B
 * \#2 As a Graphic designer I want a design for my characters based on the [Colombus Monument](https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona) surroundings in 2016.
 * \#3 As a player I want a tower to defense it.
-* \#4 As a player I want a [HUD](https://en.wikipedia.org/wiki/HUD_(video_gaming)) display to see my team status.
+* \#4 As a player I want a [HUD](https://en.wikipedia.org/wiki/HUD_(video_gaming)) display to see my team status and a menu to chose options.
 * \#5 As a Game Designer I want to have different resources to create new unities.
 * \#6 As a Game Designer I want several maps of different difficulty
 * \#7 As a Game Designer I want several units of different skills
