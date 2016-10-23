@@ -18,6 +18,6 @@ This page will define measurement guidelines for model and map designers to keep
 | Entity        | Measure               |
 |---------------|-----------------------|
 |Home Tower     | 8m x 8m x 12m (aprox) |
-|Attack Tower   | 8m x 8m x 10m (max)   |
-|Enemies        | 2m x 2m x 2m (min)    |
+|Attack Tower   | 8m x 8m x 10m (aprox)   |
+|Enemies        | 2m x 2m x 2m (aprox)    |
 |Projectiles    | Depends (must be visible for the player)    |
