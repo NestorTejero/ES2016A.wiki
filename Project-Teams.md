@@ -42,7 +42,7 @@
 |Dempere Guillermo German|nerucius|programmer||
 |Larrea Argudo Danny|dannylarrea|programmer|dannylarrea|
 |Diaz Planas Sergi|sdiaz7|programmer|sdiaz7|
-|Gonzalez Fernandez Marc|kazusaki1|programmer||
+|Gonzalez Fernandez Marc|kazusaki1|programmer|marcgonzalez|
 |Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari||
 
 # TEAM C
