@@ -30,7 +30,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - Improve the trajectory (4h).
 
 ####4.1 As a Programmer I want to refresh HUD
-- Refresh time, lifes, money (2h). DONE
+- [#58](../issues/58) Refresh time, lifes, money (2h). DONE
 
 ####6.1 As a Game Designer I want to improve/fix terrain.
 - Redefine terrain size (1h).
@@ -42,7 +42,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - Add different towers/projectiles for each slot (2h).
 
 ####??? As a Programmer I want collisions/limitations
-- [#57](../issues/57)Implement AI Pathfinding (enemies can't go through towers) (4h).
+- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (4h).
 - Player can't put towers into unplayable terrain (2h).
 
 
