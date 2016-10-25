@@ -26,8 +26,8 @@ Scrum master: Gonzalez Trastoy Alfred
 - Apply damage at end of the animation (2h).
 - Add attack speed to enemies synchronized with animation (2h).
 
-####3.1 As a Programmer I want to improve projectiles
-- Improve the trajectory (4h).
+####3.1 As a Programmer I want to improve tower's marksmanship.
+- Improve tower aiming (2h).
 
 ####4.1 As a Programmer I want to refresh HUD
 - [#58](../issues/58) Refresh time, lifes, money (2h). DONE
@@ -42,7 +42,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - Add different towers/projectiles for each slot (2h).
 
 ####??? As a Programmer I want collisions/limitations
-- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (4h).
+- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h).
 - Player can't put towers into unplayable terrain (2h).
 
 
