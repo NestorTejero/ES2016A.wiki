@@ -1,18 +1,51 @@
+# Sprint 2: Tasks
+
+- Projectils: crear-los i fer un llançament bàsic (no cal paràbola encara)
+- Enemic path finding: que detecti torretes i llocs de l'escenari per on no pot passar
+- Definir tamanys dels models perquè siguin homogenis
+- Pausa: tenir un botó al joc per pausar-lo
+- HUD funcional: imatges petites de les torretes; la torre de Colom baixa a mesura que es perd vida; el comptador de vida i temps va baixant
+- La torre rep cops: visualització i vida perduda
+- Menú d'opcions
+- So: on/off a les opcions inicials; musiqueta al menú inicial; musiqueta de fons
+
 # Team A
 Scrum master: Garcia Pol
 
 # Team B
 Scrum master: Gonzalez Trastoy Alfred
 
-- Redefine size of elements (terrain, enemies, towers, etc.)
-- Implement models/textures with scene
-- Interaction between *Projectil*, *Enemy* and *Home*
-    - Collision damage, speed, etc.
-- HUD functionality
-- Select *Tower* firing mode
-- *Enemy* collision with *Tower* and *Terrain* and implement AI Pathfinding 
-* \#1.1 *Tower* placement collision with terrain
-* \#5.1 Variety of different *Tower*
+####1.1 As a Programmer I want to implement models/textures into the scene.
+**Prerequisite: Blender models using [Game Measures](Game Measures)**
+- Import blender models into unity (1h).
+- Fix possible errors (assign scripts, colliders...) (2h).
+
+####1.2 As a Programmer I want enemies attacking home.
+**Prerequisite: Animations**
+- Investigate about animations (2h).
+- Apply damage at end of the animation (2h).
+- Add attack speed to enemies synchronized with animation (2h).
+
+####3.1 As a Programmer I want to improve projectiles
+- Improve the trajectory (4h).
+
+####4.1 As a Programmer I want to refresh HUD
+- Refresh time, lifes, money (2h). DONE
+
+####6.1 As a Game Designer I want to improve/fix terrain.
+- Redefine terrain size (1h).
+- Improve unplayable terrain (7h).
+
+####7.1 As a Programmer I want several entities
+**Prerequisite: Blender models using [Game Measures](Game Measures)**
+- Add different enemies for each wave (2h).
+- Add different towers/projectiles for each slot (2h).
+
+####??? As a Programmer I want collisions/limitations
+- [#57](../issues/57)Implement AI Pathfinding (enemies can't go through towers) (4h).
+- Player can't put towers into unplayable terrain (2h).
+
+
 
 # Team C
 Scrum master: Rodriguez Yarza Alex
