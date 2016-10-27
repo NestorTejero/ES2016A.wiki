@@ -44,6 +44,7 @@ Scrum master: Gonzalez Trastoy Alfred
 ####??? As a Programmer I want collisions/limitations
 - [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h).
 - Player can't put towers into unplayable terrain (2h).
+- Player sees different colours when Tower placing (green/red if can or cannot place it) (3h).
 
 
 
