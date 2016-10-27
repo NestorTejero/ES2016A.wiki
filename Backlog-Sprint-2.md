@@ -17,7 +17,7 @@ Scrum master: Gonzalez Trastoy Alfred
 
 ####1.1 As a Programmer I want to implement models/textures into the scene.
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
-- Import blender models into unity (1h).
+- [#61](../issues/61) Integrate Blender models into Unity (1h).
 - Fix possible errors (assign scripts, colliders...) (2h).
 
 ####1.2 As a Programmer I want enemies attacking home.
@@ -27,7 +27,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - Add attack speed to enemies synchronized with animation (2h).
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
-- Improve tower aiming (2h).
+- [#62](../issues/62) Improve Tower firing mechanics(2h).
 
 ####4.1 As a Programmer I want to refresh HUD
 - [#58](../issues/58) Refresh time, lifes, money (2h). DONE
