@@ -43,7 +43,7 @@
 |Larrea Argudo Danny|dannylarrea|programmer|dannylarrea|
 |Diaz Planas Sergi|sdiaz7|programmer|sdiaz7|
 |Gonzalez Fernandez Marc|kazusaki1|programmer|marcgonzalez|
-|Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari||
+|Gonzalez Trastoy Alfred|agonzatr17|lògica I escenari|agonzatr17|
 
 # TEAM C
 ## User Xperience (ve a classe els dimecres)
