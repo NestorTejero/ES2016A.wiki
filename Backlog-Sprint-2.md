@@ -17,7 +17,8 @@ Scrum master: Gonzalez Trastoy Alfred
 
 ####1.1 As a Programmer I want to implement models/textures into the scene.
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
-- [#61](../issues/61) Integrate Blender models into Unity (1h).
+- [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German - DONE
+- [#61](../issues/61) Integrate Blender models into Unity (1h). Dempere Guillermo German
 - Fix possible errors (assign scripts, colliders...) (2h).
 
 ####1.2 As a Programmer I want enemies attacking home.
@@ -27,10 +28,10 @@ Scrum master: Gonzalez Trastoy Alfred
 - Add attack speed to enemies synchronized with animation (2h).
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
-- [#62](../issues/62) Improve Tower firing mechanics(2h).
+- [#62](../issues/62) Improve Tower firing mechanics(2h). Dempere Guillermo German
 
 ####4.1 As a Programmer I want to refresh HUD
-- [#58](../issues/58) Refresh time, lifes, money (2h). DONE
+- [#58](../issues/58) Refresh time, lifes, money (2h). Gonzalez Fernandez Marc - DONE
 
 ####6.1 As a Game Designer I want to improve/fix terrain.
 - Redefine terrain size (1h).
@@ -39,10 +40,10 @@ Scrum master: Gonzalez Trastoy Alfred
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
 - Add different enemies for each wave (2h).
-- [#59](../issues/59) Add different towers/projectiles for each slot (2h).
+- [#59](../issues/59) Add different towers/projectiles for each slot (2h). Gonzalez Trastoy Alfred
 
 ####??? As a Programmer I want collisions/limitations
-- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h).
+- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h). Diaz Planas Sergi
 - Player can't put towers into unplayable terrain (2h).
 - Player sees different colours when Tower placing (green/red if can or cannot place it) (3h).
 
