@@ -18,8 +18,8 @@ Scrum master: Gonzalez Trastoy Alfred
 ####1.1 As a Programmer I want to implement models/textures into the scene.
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
 - [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German - DONE
-- [#61](../issues/61) Integrate Blender models into Unity (1h). Dempere Guillermo German
-- Fix possible errors (assign scripts, colliders...) (2h).
+- [#61](../issues/61) Integrate Blender models into Unity (2h). Dempere Guillermo German
+- Fix possible errors (assign scripts, colliders...) (3h).
 
 ####1.2 As a Programmer I want enemies attacking home.
 **Prerequisite: Animations**
