@@ -39,7 +39,7 @@ Scrum master: Gonzalez Trastoy Alfred
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
 - Add different enemies for each wave (2h).
-- Add different towers/projectiles for each slot (2h).
+- [#59](../issues/59)Add different towers/projectiles for each slot (2h).
 
 ####??? As a Programmer I want collisions/limitations
 - [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h).
