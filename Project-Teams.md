@@ -70,6 +70,6 @@
 |Renom Vilardell Sergi|sergirenom|dissenyador|@sergirenom||
 |Rodriguez Yarza Alex|alexroyar|dissenyador|alexroyar||
 |Llorente Pineda Edgar|edgarllorente|programmer||
-|Armas Ayala Davis Yoel|wj127|dissenyador||
+|Armas Ayala Davis Yoel|wj127|dissenyador|davis_wj|
 |Gómez Buisan Raúl|raulgb|dissenyador|@raulgb||
 |Miralles Yataco Enrique Alonso|emiralles|programmer||
