@@ -19,13 +19,13 @@ Scrum master: Gonzalez Trastoy Alfred
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
 - [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German - DONE
 - [#61](../issues/61) Integrate Blender models into Unity (2h). Dempere Guillermo German
-- Fix possible errors (assign scripts, colliders...) (3h).
+- [#69](../issues/69) Fix possible errors (assign scripts, colliders...) (3h).
 
 ####1.2 As a Programmer I want enemies attacking home.
 **Prerequisite: Animations**
-- Investigate about animations (2h).
-- Apply damage at end of the animation (2h).
-- Add attack speed to enemies synchronized with animation (2h).
+- [#68](../issues/68) Investigate about animations (2h).
+- [#67](../issues/67) Apply damage at end of the animation (2h).
+- [#66](../issues/66) Add attack speed to enemies synchronized with animation (2h).
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
 - [#62](../issues/62) Improve Tower firing mechanics(2h). Dempere Guillermo German
@@ -34,18 +34,18 @@ Scrum master: Gonzalez Trastoy Alfred
 - [#58](../issues/58) Refresh time, lifes, money (2h). Gonzalez Fernandez Marc - DONE
 
 ####6.1 As a Game Designer I want to improve/fix terrain.
-- Redefine terrain size (1h).
-- Improve unplayable terrain (7h).
+- [#60](../issues/60) Redefine terrain size (1h).
+- [#65](../issues/65) Improve unplayable terrain (7h).
 
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
-- Add different enemies for each wave (2h).
+- [#64](../issues/64) Add different enemies for each wave (2h).
 - [#59](../issues/59) Add different towers/projectiles for each slot (2h). Gonzalez Trastoy Alfred
 
 ####??? As a Programmer I want collisions/limitations
 - [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h). Diaz Planas Sergi
-- Player can't put towers into unplayable terrain (2h).
-- Player sees different colours when Tower placing (green/red if can or cannot place it) (3h).
+- [#63](../issues/63) Player can't put towers into unplayable terrain (2h).
+- [#70](../issues/70) Player sees different colours when Tower placing (green/red if can or cannot place it) (3h).
 
 
 
