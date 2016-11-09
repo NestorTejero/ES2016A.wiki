@@ -62,5 +62,5 @@ Scrum master: Gonzalez Trastoy Alfred
 Scrum master: Rodriguez Yarza Alex
 
 
-- [#73](../issues/73) Create Botons and Texts (2h).
-- [#74](../issues/74) Redesign the main Menu and fix some posible bug  (4h).
+- [#73](../issues/73) Create Botons and Texts(Design and programming). Raül Gómez Buisan(3h).
+- [#74](../issues/74) Redesign the main Menu and fix some posible bug(Design and programming). Raül Gómez Buisan (5h).
