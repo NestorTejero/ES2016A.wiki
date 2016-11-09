@@ -14,13 +14,13 @@ Scrum master: Garcia Pol
 
 Sprint 2 Task Backlog
 
-#54 Crear animación ataque del modelo de Torreta Dino 8 hours
-#51 Crear animación andar del modelo de Cavernicola Grande 6 hours
-#49 Mejorar diseño de personaje Cavernicola Grande 2 hours
-#50 Crear animación  de Cavernicola basico 8 hours
-#55 Crear modelo de proyectiles 8 hours
-#53 Crear animación ataque del modelo de Torreta Tanque 8 hours
-#52 Crear animación andar Cerdo 8 hours
+- [#54](../issues/54) Crear animación ataque del modelo de Torreta Dino 8 hours
+- [#51](../issues/51) Crear animación andar del modelo de Cavernicola Grande 6 hours
+- [#49](../issues/49) Mejorar diseño de personaje Cavernicola Grande 2 hours
+- [#50](../issues/50) Crear animación  de Cavernicola basico 8 hours
+- [#55](../issues/55) Crear modelo de proyectiles 8 hours
+- [#53](../issues/53) Crear animación ataque del modelo de Torreta Tanque 8 hours
+- [#52](../issues/52) Crear animación andar Cerdo 8 hours
 
 # Team B
 Scrum master: Gonzalez Trastoy Alfred
