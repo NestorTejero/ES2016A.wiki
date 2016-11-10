@@ -36,8 +36,8 @@ Scrum master: Gonzalez Trastoy Alfred
 ####1.2 As a Programmer I want enemies attacking home.
 **Prerequisite: Animations**
 - [#68](../issues/68) Investigate about animations (3h). Larrea Argudo Danny
-- [#67](../issues/67) Apply damage at end of the animation (2h).
-- [#66](../issues/66) Add attack speed to enemies synchronized with animation (2h).
+- [#67](../issues/67) Apply damage at end of the animation (2h). Larrea Argudo Danny
+- [#66](../issues/66) Add attack speed to enemies synchronized with animation (2h). Larrea Argudo Danny
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
 - [#62](../issues/62) Improve Tower firing mechanics (3h). Dempere Guillermo German & Diaz Planas Sergi - DONE
