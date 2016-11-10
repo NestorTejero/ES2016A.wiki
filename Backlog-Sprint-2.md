@@ -9,6 +9,7 @@
 - Menú d'opcions
 - So: on/off a les opcions inicials; musiqueta al menú inicial; musiqueta de fons
 
+
 # Team A
 Scrum master: Garcia Pol
 
@@ -22,13 +23,14 @@ Sprint 2 Task Backlog
 - [#53](../issues/53) Crear animación ataque del modelo de Torreta Tanque 8 hours
 - [#52](../issues/52) Crear animación andar Cerdo 8 hours
 
+
 # Team B
 Scrum master: Gonzalez Trastoy Alfred
 
 ####1.1 As a Programmer I want to implement models/textures into the scene.
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
-- [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German - DONE
-- [#61](../issues/61) Integrate Blender models into Unity (2h). Dempere Guillermo German
+- [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German
+- [#61](../issues/61) Integrate Blender models into Unity (3h). Dempere Guillermo German & Gonzalez Trastoy Alfred
 - [#69](../issues/69) Fix possible errors (assign scripts, colliders...) (3h).
 
 ####1.2 As a Programmer I want enemies attacking home.
@@ -38,7 +40,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - [#66](../issues/66) Add attack speed to enemies synchronized with animation (2h).
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
-- [#62](../issues/62) Improve Tower firing mechanics(2h). Dempere Guillermo German
+- [#62](../issues/62) Improve Tower firing mechanics (2h). Dempere Guillermo German & Diaz Planas Sergi - DONE
 
 ####4.1 As a Programmer I want to refresh HUD
 - [#58](../issues/58) Refresh time, lifes, money (2h). Gonzalez Fernandez Marc - DONE
@@ -48,19 +50,20 @@ Scrum master: Gonzalez Trastoy Alfred
 
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
-- [#64](../issues/64) Add different enemies for each wave (2h).
+- [#64](../issues/64) Add different enemies for each wave (2h). Gonzalez Fernandez Marc
 - [#59](../issues/59) Add different towers/projectiles for each slot (2h). Gonzalez Trastoy Alfred
 
 ####??? As a Programmer I want collisions/limitations
 - [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h). Diaz Planas Sergi
-- [#63](../issues/63) Player can't put towers into unplayable terrain (2h).
-- [#70](../issues/70) Player sees different colours when Tower placing (green/red if can or cannot place it) (3h).
+- [#63](../issues/63) Player can't put towers into unplayable terrain (2h). Gonzalez Fernandez Marc & Diaz Planas Sergi & Gonzalez Trastoy Alfred
+- [#70](../issues/70) Player sees different colours when Tower placing (green/red if can or cannot place it) (3h). Gonzalez Fernandez Marc
 
+#### Others
+- [#75](../issues/75) Merging Git branches with Team A (1h). Dempere Guillermo German
 
 
 # Team C
 Scrum master: Rodriguez Yarza Alex
-
 
 - [#73](../issues/73) Create Botons and Texts(Design and programming). Raül Gómez Buisan(3h).
 - [#74](../issues/74) Redesign the main Menu and fix some posible bug(Design and programming). Raül Gómez Buisan (5h).
