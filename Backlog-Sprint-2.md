@@ -65,5 +65,18 @@ Scrum master: Gonzalez Trastoy Alfred
 # Team C
 Scrum master: Rodriguez Yarza Alex
 
-- [#73](../issues/73) Create Botons and Texts(Design and programming). Raül Gómez Buisan(3h).
-- [#74](../issues/74) Redesign the main Menu and fix some posible bug(Design and programming). Raül Gómez Buisan (5h).
+- [#74] (../issues/74) Redesign the main Menu and fix some posible bug	
+- [#73] (../issues/73) Create Botons and Texts	
+- [#78] (../issues/78) Menu Pausa Ingame	
+- [#82] (../issues/82) Musica Ingame y de pausa (codigo)	
+- [#79] (../issues/79) Menu settings in game	
+- [#86] (../issues/86) Menú configuración en menu principal - mute escena menú principal y todo el juego	
+- [#76] (../issues/76) Diseñar imágenes menú pausa	
+- [#81] (../issues/81) Configurar menú de opciones en pausa	
+- [#80] (../issues/80) Configurar menú pausa	
+- [#77] (../issues/77) Diseñar imágenes menú configuración	
+- [#83] (../issues/83) Adding towers to HUD	
+- [#84] (../issues/84) Adding avatar to lower hud	
+- [#85] (../issues/85) Integrating working hud elements	
+- [#72] (../issues/72) Create intro screen	
+- [#71] (../issues/71) Remake loading screen
