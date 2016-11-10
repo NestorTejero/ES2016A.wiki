@@ -31,7 +31,7 @@ Scrum master: Gonzalez Trastoy Alfred
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
 - [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German
 - [#61](../issues/61) Integrate Blender models into Unity (3h). Dempere Guillermo German & Gonzalez Trastoy Alfred
-- [#69](../issues/69) Fix possible errors (assign scripts, colliders...) (5h).
+- [#69](../issues/69) Fix possible errors (assign scripts, colliders...) (5h). Everyone
 
 ####1.2 As a Programmer I want enemies attacking home.
 **Prerequisite: Animations**
@@ -40,13 +40,13 @@ Scrum master: Gonzalez Trastoy Alfred
 - [#66](../issues/66) Add attack speed to enemies synchronized with animation (2h). Larrea Argudo Danny
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
-- [#62](../issues/62) Improve Tower firing mechanics (3h). Dempere Guillermo German & Diaz Planas Sergi - DONE
+- [#62](../issues/62) Improve Tower firing mechanics (3h). Dempere Guillermo German & Diaz Planas Sergi
 
 ####4.1 As a Programmer I want to refresh HUD
-- [#58](../issues/58) Refresh time, lifes, money (3h). Gonzalez Fernandez Marc - DONE
+- [#58](../issues/58) Refresh time, lifes, money (3h). Gonzalez Fernandez Marc
 
 ####6.1 As a Game Designer I want to improve/fix terrain.
-- [#65](../issues/65) Improve unplayable terrain + Resize terrain (8h). Mier Pons Aitor - DONE
+- [#65](../issues/65) Improve unplayable terrain + Resize terrain (8h). Mier Pons Aitor
 
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
