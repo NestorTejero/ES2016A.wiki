@@ -10,6 +10,7 @@ Let's make the Estàtua de Colon de la UB be the tower to defense!
  * [Backlog Sprint 2](Backlog Sprint 2)
  * [Backlog Sprint 3](Backlog Sprint 3)
 * [Design notes](Design notes)
+ * [Game Measures](Game Measures)
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
