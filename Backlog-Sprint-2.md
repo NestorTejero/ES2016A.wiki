@@ -31,7 +31,7 @@ Scrum master: Gonzalez Trastoy Alfred
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
 - [#60](../issues/60) Redefine game dimensions (1h). Dempere Guillermo German
 - [#61](../issues/61) Integrate Blender models into Unity (3h). Dempere Guillermo German & Gonzalez Trastoy Alfred
-- [#69](../issues/69) Fix possible errors (assign scripts, colliders...) (3h).
+- [#69](../issues/69) Fix possible errors (assign scripts, colliders...) (5h).
 
 ####1.2 As a Programmer I want enemies attacking home.
 **Prerequisite: Animations**
