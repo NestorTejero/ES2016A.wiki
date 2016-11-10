@@ -14,6 +14,7 @@ Scrum master: Dempere Guillermo German
 
 #### Balance initial money and type of towers you can put at the beginning (p.e. 1st tower unlocked since Round 1, 2nd tower unlocked at Round 3, etc.)
 #### Cancell tower placement and control the placing when click on another type of tower
+#### Difficulty
 
 
 
