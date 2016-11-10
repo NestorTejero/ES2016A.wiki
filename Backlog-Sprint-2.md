@@ -35,27 +35,27 @@ Scrum master: Gonzalez Trastoy Alfred
 
 ####1.2 As a Programmer I want enemies attacking home.
 **Prerequisite: Animations**
-- [#68](../issues/68) Investigate about animations (2h).
+- [#68](../issues/68) Investigate about animations (3h). Larrea Argudo Danny
 - [#67](../issues/67) Apply damage at end of the animation (2h).
 - [#66](../issues/66) Add attack speed to enemies synchronized with animation (2h).
 
 ####3.1 As a Programmer I want to improve tower's marksmanship.
-- [#62](../issues/62) Improve Tower firing mechanics (2h). Dempere Guillermo German & Diaz Planas Sergi - DONE
+- [#62](../issues/62) Improve Tower firing mechanics (3h). Dempere Guillermo German & Diaz Planas Sergi - DONE
 
 ####4.1 As a Programmer I want to refresh HUD
-- [#58](../issues/58) Refresh time, lifes, money (2h). Gonzalez Fernandez Marc - DONE
+- [#58](../issues/58) Refresh time, lifes, money (3h). Gonzalez Fernandez Marc - DONE
 
 ####6.1 As a Game Designer I want to improve/fix terrain.
 - [#65](../issues/65) Improve unplayable terrain + Resize terrain (8h).
 
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
-- [#64](../issues/64) Add different enemies for each wave (2h). Gonzalez Fernandez Marc
-- [#59](../issues/59) Add different towers/projectiles for each slot (2h). Gonzalez Trastoy Alfred
+- [#64](../issues/64) Add different enemies for each wave (3h). Gonzalez Fernandez Marc
+- [#59](../issues/59) Add different towers/projectiles for each slot (3h). Gonzalez Trastoy Alfred
 
 ####??? As a Programmer I want collisions/limitations
-- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (6h). Diaz Planas Sergi
-- [#63](../issues/63) Player can't put towers into unplayable terrain (2h). Gonzalez Fernandez Marc & Diaz Planas Sergi & Gonzalez Trastoy Alfred
+- [#57](../issues/57) Implement AI Pathfinding (enemies can't go through towers) (7h). Diaz Planas Sergi
+- [#63](../issues/63) Player can't put towers into unplayable terrain (3h). Gonzalez Fernandez Marc & Diaz Planas Sergi & Gonzalez Trastoy Alfred
 - [#70](../issues/70) Player sees different colours when Tower placing (green/red if can or cannot place it) (3h). Gonzalez Fernandez Marc
 
 #### Others
