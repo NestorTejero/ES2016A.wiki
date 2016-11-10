@@ -5,4 +5,4 @@ Scrum master: Forteza Ocaña Nicolas Martin
 Scrum master: Larrea Argudo Danny
 
 # TEAM C
-Scrum master: Llorente Pineda Edgar
+Scrum master: Armas Ayala Davis Yoel
