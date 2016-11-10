@@ -1,26 +1,23 @@
 # TEAM A
-Scrum master: Forteza Ocaña Nicolas Martin
+Scrum master: Forteza Ocaña, Nicolas Martin
 
 # TEAM B
-Scrum master: Dempere Guillermo German
+Scrum master: Dempere Guillermo, German
 
-### Have to order by priority:
-#### Enemies face where they are going (rotate if needed) 
-#### Generate X enemies per *round*
-#### Count *round* level
-#### Create functions that return:
-- Actual *round* level
-- Remaining enemies (in the actual round)
-- Total enemies (in the actual round)
-
-#### Balance initial money and type of towers you can put at the beginning (p.e. 1st tower unlocked since Round 1, 2nd tower unlocked at Round 3, etc.)
-#### Cancell tower placement and control the placing when click on another type of tower
-#### Difficulty
-#### Select tower and sell
-#### Make towers so you can upgrade them (prerequisit: put tower characteristics in relation with the cost)
-
-
-
+### Tasks:
+1. Continue Model integration.
+ - Fix enemy movement and model rotation.
+ - Add missing models for towers etc.
+2. Refine existing Round Manager:
+ - Current ROUND Number.
+ - Remaining Enemies (in the current round).
+ - Total Enemies (in the current round).
+3. Cancel tower placement and control the placing when click on another type of tower.
+4. Selecting Towers to sell.
+5. Selecting Towers to upgrade them.
+6. Adjust Economy:
+ - Be able to purchase a single tower at the beginning
+ - Enemies give a proportionate ammount of currency (for example 5 basic enemies for one basic tower)
 
 # TEAM C
-Scrum master: Armas Ayala Davis Yoel
+Scrum master: Armas Ayala, Davis Yoel
