@@ -12,7 +12,7 @@ Scrum master: Dempere Guillermo, German
  - Current ROUND Number.
  - Remaining Enemies (in the current round).
  - Total Enemies (in the current round).
-3. Cancel tower placement and control the placing when click on another type of tower.
+3. Fix Tower Placement bug when selecting a different tower.
 4. Selecting Towers to sell.
 5. Selecting Towers to upgrade them.
 6. Adjust Economy:
