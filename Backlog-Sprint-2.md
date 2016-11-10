@@ -46,7 +46,7 @@ Scrum master: Gonzalez Trastoy Alfred
 - [#58](../issues/58) Refresh time, lifes, money (3h). Gonzalez Fernandez Marc - DONE
 
 ####6.1 As a Game Designer I want to improve/fix terrain.
-- [#65](../issues/65) Improve unplayable terrain + Resize terrain (8h).
+- [#65](../issues/65) Improve unplayable terrain + Resize terrain (8h). Mier Pons Aitor - DONE
 
 ####7.1 As a Programmer I want several entities
 **Prerequisite: Blender models using [Game Measures](Game Measures)**
