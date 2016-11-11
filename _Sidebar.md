@@ -1,6 +1,7 @@
 - [Home](home)
 - [Design notes](Design notes)
  - [Game Measures](Game Measures)
+ - [Models Naming Conventions](Models Naming Convention)
 - [Teams](Project%20Teams)
  - [TEAM A: Models: building and characters](Project%20Teams#team-a)
  - [TEAM B: Game Logic, Game Design and Map Design](Project%20Teams#team-b)
