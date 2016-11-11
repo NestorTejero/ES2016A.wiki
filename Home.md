@@ -11,7 +11,7 @@ Let's make the Estàtua de Colon de la UB be the tower to defense!
  * [Backlog Sprint 3](Backlog Sprint 3)
 * [Design notes](Design notes)
  * [Game Measures](Game Measures)
- * [Naming Convention](Naming Conventions)
+ * **NEW** [Naming Convention](Naming Conventions)
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
