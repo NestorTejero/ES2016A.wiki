@@ -27,7 +27,7 @@ Scrum master: Dempere Guillermo, German
 Scrum master: Armas Ayala, Davis Yoel
 
 ##Tasks:
-**# 1. As a user, I want to see info about my current match and understand what's going on.**
+# 1. As a user, I want to see info about my current match and understand what's going on.**
 ### - [#105](../issues/105) Configure a transparent background Image
 ### - [#107](../issues/107) Create Icons for the 'options menu'
 ### - [#109](../issues/109) Show the current 'Enemies wave'
@@ -35,11 +35,11 @@ Scrum master: Armas Ayala, Davis Yoel
 ### - [#111](../issues/111) Notify our earnings
 ### - [#112](../issues/112) Show a 'Game Over' state
 
-**# 2. As a user, I want to have some control over the game.**
+# 2. As a user, I want to have some control over the game.**
 ### - [#114](../issues/114) Create a 'Change Difficulty' option for the game
 ### - [#110](../issues/110) Create an 'Advanced Start Button'
 
-**# 3. As I user, I want to see coherence between what I see and what I'm playing.**
+# 3. As I user, I want to see coherence between what I see and what I'm playing.**
 ### - [#105](../issues/105) Configure a transparent background Image
 ### - [#106](../issues/106) Chage text's font/syle of the main menu
 ### - [#108](../issues/108) Create a 'Back to main menu' option
