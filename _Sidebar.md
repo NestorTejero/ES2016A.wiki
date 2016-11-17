@@ -1,4 +1,5 @@
 - [Home](home)
+- [Track of sessions](Sessions)
 - [Design notes](Design notes)
  - [Game Measures](Game Measures)
  - [Naming Conventions](Naming Conventions)
