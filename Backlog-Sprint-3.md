@@ -33,7 +33,7 @@ Scrum master: Dempere Guillermo, German
  - [#93](../issues/93) Upgrade selected Tower.
 5. [#95](../issues/95) Improve Terrain and Adjust particles
  - Solve lag on low-end computers.
-6. [#95](../issues/95) Adjust Economy:
+6. [#94](../issues/94) Adjust Economy:
  - Be able to purchase a single tower at the beginning
  - Enemies give a proportionate ammount of currency (for example 5 basic enemies for one basic tower)
 
