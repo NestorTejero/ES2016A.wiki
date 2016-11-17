@@ -1,5 +1,11 @@
 # TEAM A
 Scrum master: Forteza Ocaña, Nicolas Martin
+0. [#104] (.. /issues/104) Renaming all the files following the [Naming Convention] (.. /wiki/Naming Conventions)
+1. [#101] (.. /issues/101) Create different models of the Colon tower to see the destruction (Victor).
+2. [#100] (.. /issues/100) Improve the existing towers, they need to look more like towers.
+3. [#103] (.. /issues/103) Create a new tower
+4. [#102] (.. /issues/102) Improve the pig model.
+5. [#115] (.. /issues/115) Add an ambient occlusion to all the models.
 
 # TEAM B
 Scrum master: Dempere Guillermo, German
