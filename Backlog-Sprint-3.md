@@ -52,11 +52,14 @@ Scrum master: Armas Ayala, Davis Yoel
  - [#112](../issues/112) _Show a 'Game Over' state_ @emiralles
 
 2. As a user, I want to have some control over the game.
- - [#114](../issues/114) Create a 'Change Difficulty' option for the game @edgarllorente
- - [#110](../issues/110) Create an 'Advanced Start Button' @edgarllorente
+ - [#114](../issues/114) _Create a 'Change Difficulty' option for the game_ @edgarllorente
+ - [#110](../issues/110) _Create an 'Advanced Start Button'_ @edgarllorente
 
 3. As I user, I want to see coherence between what I see and what I'm playing.
- - [#105](../issues/105) Configure a transparent background Image @sergirenom
- - [#106](../issues/106) Change text's font/syle of the main menu, start and Loading @raulgb
- - [#108](../issues/108) Create a 'Back to main menu' option @emiralles
- - [#113](../issues/113) Create a different Background Image for the upper HUB @alexroyar
+ - [#105](../issues/105) _Configure a transparent background Image_ @sergirenom
+ - [#106](../issues/106) _Chage text's font/syle of the main menu_ @raulgb
+ - [#108](../issues/108) _Create a 'Back to main menu' option_ @emiralles
+ - [#113](../issues/113) _Create a different Background Image for the upper HUB_ @alexroyar
+
+4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
+ - [#120](../issues/120) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127
