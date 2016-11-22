@@ -41,20 +41,22 @@ Scrum master: Dempere Guillermo, German
 Scrum master: Armas Ayala, Davis Yoel
 
 ##Tasks:
-1. ## As a user, I want to see info about my current match and understand what's going on.
-### - [#105](../issues/105) Configure a transparent background Image
-### - [#107](../issues/107) Create Icons for the 'options menu'
-### - [#109](../issues/109) Show the current 'Enemies wave'
-### - [#110](../issues/110) Create an 'Advanced Start Button'
-### - [#111](../issues/111) Notify our earnings
-### - [#112](../issues/112) Show a 'Game Over' state
+### *** Epic Story:** _#4 As a player I want a HUD display to see my team status and a menu to chose options._
 
-2. ## As a user, I want to have some control over the game.
-### - [#114](../issues/114) Create a 'Change Difficulty' option for the game
-### - [#110](../issues/110) Create an 'Advanced Start Button'
+1. **As a user, I want to see info about my current match and understand what's going on.**
+ - [#105](../issues/105) _Configure a transparent background Image_ @sergirenom
+ - [#107](../issues/107) _Create Icons for the 'options menu'_ @sergirenom
+ - [#109](../issues/109) _Show the current 'Enemies wave'_ @wj127
+ - [#110](../issues/110) _Create an 'Advanced Start Button'_ @edgarllorente
+ - [#111](../issues/111) _Notify our earnings_ @alexroyar
+ - [#112](../issues/112) _Show a 'Game Over' state_ @emiralles
 
-3. ## As I user, I want to see coherence between what I see and what I'm playing.
-### - [#105](../issues/105) Configure a transparent background Image
-### - [#106](../issues/106) Chage text's font/syle of the main menu
-### - [#108](../issues/108) Create a 'Back to main menu' option
-### - [#113](../issues/113) Create a different Background Image for the upper HUB
+2. As a user, I want to have some control over the game.
+ - [#114](../issues/114) Create a 'Change Difficulty' option for the game @edgarllorente
+ - [#110](../issues/110) Create an 'Advanced Start Button' @edgarllorente
+
+3. As I user, I want to see coherence between what I see and what I'm playing.
+ - [#105](../issues/105) Configure a transparent background Image @sergirenom
+ - [#106](../issues/106) Chage text's font/syle of the main menu @raulgb
+ - [#108](../issues/108) Create a 'Back to main menu' option @emiralles
+ - [#113](../issues/113) Create a different Background Image for the upper HUB @alexroyar
