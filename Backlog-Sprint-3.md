@@ -41,7 +41,7 @@ Scrum master: Dempere Guillermo, German
 Scrum master: Armas Ayala, Davis Yoel
 
 ##Tasks:
-### ** Epic Story:** _#4 As a player I want a HUD display to see my team status and a menu to chose options._
+### Epic Story: _#4 As a player I want a HUD display to see my team status and a menu to chose options._
 
 1. **As a user, I want to see info about my current match and understand what's going on.**
  - [#105](../issues/105) _Configure a transparent background Image_ @sergirenom
