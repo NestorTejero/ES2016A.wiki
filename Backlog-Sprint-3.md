@@ -57,6 +57,6 @@ Scrum master: Armas Ayala, Davis Yoel
 
 3. As I user, I want to see coherence between what I see and what I'm playing.
  - [#105](../issues/105) Configure a transparent background Image @sergirenom
- - [#106](../issues/106) Chage text's font/syle of the main menu @raulgb
+ - [#106](../issues/106) Change text's font/syle of the main menu, start and Loading @raulgb
  - [#108](../issues/108) Create a 'Back to main menu' option @emiralles
  - [#113](../issues/113) Create a different Background Image for the upper HUB @alexroyar
