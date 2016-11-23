@@ -1,19 +1,32 @@
 # TEAM A
 Scrum master: Forteza Ocaña, Nicolas Martin
 
-Sprint 3 Task Backlog
+##Sprint 3 Task Backlog
+
+
+### As a programer I want a more organized
 
 0. [#104] (../../issues/104) Renaming all the files following the [Naming Convention] (.. /wiki/Naming Conventions)
 
+### As a player I want to see the progress of the game
+
 1. [#101] (../../issues/101) Create different models of the Colon tower to see the destruction (Victor).
+
+### As a player I want a tower to defense it
 
 2. [#100] (../../issues/100) Improve the existing towers, they need to look more like towers.
 
 3. [#103] (../../issues/103) Create a new tower
 
+### As a player I want enemy units to beat
+
 4. [#102] (../../issues/102) Improve the pig model.
 
+### As a player I want more graphic quality
+
 5. [#115] (../../issues/115) Add an ambient occlusion to all the models.
+
+6. [#115] (../../issues/115) Colaborate with the Team B for the integration
 
 # TEAM B
 Scrum master: Dempere Guillermo, German
