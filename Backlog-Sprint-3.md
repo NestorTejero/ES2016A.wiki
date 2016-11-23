@@ -50,6 +50,8 @@ Scrum master: Armas Ayala, Davis Yoel
  - [#110](../issues/110) _Create an 'Advanced Start Button'_ @edgarllorente
  - [#111](../issues/111) _Notify our earnings_ @alexroyar
  - [#112](../issues/112) _Show a 'Game Over' state_ @emiralles
+ - [#123](../issues/123) _Create Method to Show the Earnings_ @alexroyar
+ - [#124](../issues/124) _Adapt the "Health & Money" icons to the new upper HUD_ @alexroyar
 
 2. As a user, I want to have some control over the game.
  - [#114](../issues/114) _Create a 'Change Difficulty' option for the game_ @edgarllorente
