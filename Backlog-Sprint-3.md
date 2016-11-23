@@ -28,7 +28,7 @@ Scrum master: Forteza Ocaña, Nicolas Martin
 
 
 
-6. Colaborate with the Team B for the integration
+6. [#98](../issues/98) Colaborate with the Team B for the integration
 
 # TEAM B
 Scrum master: Dempere Guillermo, German
