@@ -26,7 +26,9 @@ Scrum master: Forteza Ocaña, Nicolas Martin
 
 5. [#115] (../../issues/115) Add an ambient occlusion to all the models.
 
-6. [#115] (../../issues/115) Colaborate with the Team B for the integration
+
+
+6. Colaborate with the Team B for the integration
 
 # TEAM B
 Scrum master: Dempere Guillermo, German
