@@ -66,3 +66,4 @@ Scrum master: Armas Ayala, Davis Yoel
 
 4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
  - [#120](../issues/120) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127
+ - [#125](../issues/125) _Keep Control Over the Team_ @wj127
