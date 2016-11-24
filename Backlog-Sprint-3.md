@@ -74,8 +74,8 @@ Scrum master: Armas Ayala, Davis Yoel
 
 3. As I user, I want to see coherence between what I see and what I'm playing.
  - [#105](../issues/105) _Configure a transparent background Image_ @sergirenom **->** 3h
- - [#106](../issues/106) _Chage text's font/syle of the main menu_ @raulgb **->** 3h
- - [#121](../issues/121) _Make startScene, Loading Scene and mainMenu responsive_ @raulgb **->** 3h
+ - [#106](../issues/106) _Chage text's font/syle of the main menu_ @raulgb **->** 2h
+ - [#121](../issues/121) _Make startScene, Loading Scene and mainMenu responsive_ @raulgb **->** 5h
  - [#108](../issues/108) _Create a 'Back to main menu' option_ @emiralles **->** 4h
  - [#113](../issues/113) _Create a different Background Image for the upper HUB_ @alexroyar **->** 1h
 
