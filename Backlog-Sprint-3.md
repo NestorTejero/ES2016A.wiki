@@ -80,5 +80,5 @@ Scrum master: Armas Ayala, Davis Yoel
  - [#113](../issues/113) _Create a different Background Image for the upper HUB_ @alexroyar **->** 1h
 
 4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
- - [#120](../issues/120) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127 **->** (Sergi 3h), (Davis 2h), (Edgar 3h), (Alex 2h), (Raúl 3h)
+ - [#120](../issues/120) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127 **->** (Sergi 3h), (Davis 2h), (Edgar 3h), (Alex 2h), (Raúl +1h)
  - [#125](../issues/125) _Keep Control Over the Team_ @wj127 **->** 2h
