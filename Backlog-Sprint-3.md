@@ -64,7 +64,7 @@ Scrum master: Armas Ayala, Davis Yoel
  - [#109](../issues/109) _Show the current 'Enemies wave'_ @wj127 **->** 4h
  - [#110](../issues/110) _Create an 'Advanced Start Button'_ @edgarllorente **->** 3h
  - [#111](../issues/111) _Notify our earnings_ @alexroyar **->** 1h
- - [#112](../issues/112) _Show a 'Game Over' state_ @emiralles **->** 4h
+ - [#112](../issues/112) _Show a 'Game Over' state_ @emiralles **->** 6h
  - [#123](../issues/123) _Create Method to Show the Earnings_ @alexroyar **->** 2h
  - [#124](../issues/124) _Adapt the "Health & Money" icons to the new upper HUD_ @alexroyar **->** 2h
 
@@ -76,7 +76,7 @@ Scrum master: Armas Ayala, Davis Yoel
  - [#105](../issues/105) _Configure a transparent background Image_ @sergirenom **->** 3h
  - [#106](../issues/106) _Chage text's font/syle of the main menu_ @raulgb **->** 2h
  - [#121](../issues/121) _Make startScene, Loading Scene and mainMenu responsive_ @raulgb **->** 5h
- - [#108](../issues/108) _Create a 'Back to main menu' option_ @emiralles **->** 4h
+ - [#108](../issues/108) _Create a 'Back to main menu' option_ @emiralles **->** 2h
  - [#113](../issues/113) _Create a different Background Image for the upper HUB_ @alexroyar **->** 1h
 
 4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
