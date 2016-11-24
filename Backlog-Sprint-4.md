@@ -9,6 +9,6 @@ Scrum master:
 ### Tasks:
 
 # TEAM C
-Scrum master: 
+**Scrum master:** Gómez Buisan, Raül
 
 ### Tasks:
