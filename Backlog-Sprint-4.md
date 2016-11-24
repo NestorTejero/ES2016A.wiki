@@ -4,7 +4,7 @@ Scrum master:
 ### Tasks:
 
 # TEAM B
-Scrum master: Larrea Argudo, Danny
+**Scrum master:** Larrea Argudo, Danny
 
 ### Tasks:
 
