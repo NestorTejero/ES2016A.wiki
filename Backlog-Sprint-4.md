@@ -44,10 +44,8 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 2. **As a user, I want to have some control over the game.**
  - [#142](../issues/142) _Have the opportunity to choose the level of difficulty_ 
- - [#129](../issues/129) _Add difficulty levels_ 
+ - [#129](../issues/129) _Add difficulty levels:Choose the difficulty logic of the game with TeamA_ 
  - [#143](../issues/143) _Sound of only one enemy_ 
-
- Choose the difficulty logic of the game with TeamA. 
 
 3. **As I user, I want the game to be more interactive.**
  - [#145](../issues/145) _Redesign GameOver_ 
