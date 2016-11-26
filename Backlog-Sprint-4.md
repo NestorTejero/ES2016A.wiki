@@ -37,23 +37,19 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 ###Tasks:
 
-1. **As a user, I want an homogeneous design of the user interface**
+1. **As a user, I want an homogeneous design of the user interface.**
  - [#133](../issues/133) _Redesign settings main menu_ 
  - [#141](../issues/141) _Redesign, menus, botons _ 
 
 
-2. As a user, I want to have some control over the game.
+2. **As a user, I want to have some control over the game.**
  - [#142](../issues/142) _Have the opportunity to choose the level of difficulty _ 
  - [#143](../issues/143) _Sound of only one enemy_ 
 Posible: Choose the difficulty logic of the game with TeamA. 
 
-3. As I user, I want the game to be more interactive.
-- Que hi hagi una historieta per cada nivell que contingui la definicio de que has de fer
-i que contingui una petita animació amb un monigote dels del joc
-- Al game Over un resum de la partida, puntuació, enemics matats, has matat tants enemics, i el temps 
-que has durat
-- Fondo del menu dinámico con el que tenemos ahora(o una animación en el fondo actual o con el fondo del 
-juego)
+3. **As I user, I want the game to be more interactive.**
+ - [#145](../issues/145) _Redesign GameOver _ 
+ - [#146](../issues/146) _Dynamic background of main menu_ 
 
 
 4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
