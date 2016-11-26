@@ -24,6 +24,9 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 7. Creation of new projectiles.
 
+8. Create a blood texture.
+
+
 # TEAM B
 **Scrum master:** Larrea Argudo, Danny
 
