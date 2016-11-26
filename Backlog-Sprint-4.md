@@ -52,6 +52,6 @@ Posible: Choose the difficulty logic of the game with TeamA.
  - [#146](../issues/146) _Dynamic background of main menu_ 
 
 
-4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
- - [#120](../issues/120) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127 
- - [#125](../issues/125) _Keep Control Over the Team_ @raulgb 
+4. **Inner Issue (this is a inner team issue, it doesn't need to have a user story):**
+ - [#147](../issues/147) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127 
+ - [#148](../issues/148) _Keep Control Over the Team_ @raulgb 
