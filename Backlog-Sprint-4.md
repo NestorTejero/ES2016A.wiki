@@ -35,4 +35,27 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 # TEAM C
 **Scrum master:** Gómez Buisan, Raül
 
-### Tasks:
+###Tasks:
+
+1. **As a user, I want an homogeneous design of the user interface**
+ - [#133](../issues/133) _Settings main menu - Redesign TeamC_ 
+- Que tots els botons i tot el disseny tingui la mateixa línia
+
+
+2. As a user, I want to have some control over the game.
+ - Pantalla per escollir el nivell al menu principal
+- Hem de decidir els nivells i dificultat amb teamA, segurament ja ho facin ells
+- Soroll d'un sol enemic
+
+3. As I user, I want the game to be more interactive.
+- Que hi hagi una historieta per cada nivell que contingui la definicio de que has de fer
+i que contingui una petita animació amb un monigote dels del joc
+- Al game Over un resum de la partida, puntuació, enemics matats, has matat tants enemics, i el temps 
+que has durat
+- Fondo del menu dinámico con el que tenemos ahora(o una animación en el fondo actual o con el fondo del 
+juego)
+
+
+4. Inner Issue (this is a inner team issue, it doesn't need to have a user story):
+ - [#120](../issues/120) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127 
+ - [#125](../issues/125) _Keep Control Over the Team_ @raulgb 
