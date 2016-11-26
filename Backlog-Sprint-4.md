@@ -7,6 +7,9 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 2. Improve the turrets:
    - Make changes to the towers to create an improved new version.
 
+3. Improve the enemies:
+   - Make improvements on enemies.
+
 3. New troops:
    - Create new enemies for different rounds.
 
