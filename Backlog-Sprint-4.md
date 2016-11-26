@@ -43,15 +43,18 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 
 2. **As a user, I want to have some control over the game.**
- - [#142](../issues/142) _Have the opportunity to choose the level of difficulty _ 
+ - [#142](../issues/142) _Have the opportunity to choose the level of difficulty_ 
+ - [#129](../issues/129) _Add difficulty levels_ 
  - [#143](../issues/143) _Sound of only one enemy_ 
-Posible: Choose the difficulty logic of the game with TeamA. 
+
+ Choose the difficulty logic of the game with TeamA. 
 
 3. **As I user, I want the game to be more interactive.**
- - [#145](../issues/145) _Redesign GameOver _ 
+ - [#145](../issues/145) _Redesign GameOver_ 
  - [#146](../issues/146) _Dynamic background of main menu_ 
 
 
 4. **Inner Issue (this is a inner team issue, it doesn't need to have a user story):**
+ - [#131](../issues/131) _Fix bugs Sprint 3_ 
  - [#147](../issues/147) _Organize/Fix Problems/Integrate_ @edgarllorente @raulgb @alexroyar @sergirenom @wj127 
  - [#148](../issues/148) _Keep Control Over the Team_ @raulgb 
