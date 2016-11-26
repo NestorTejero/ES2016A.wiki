@@ -43,9 +43,9 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 
 2. As a user, I want to have some control over the game.
- - Pantalla per escollir el nivell al menu principal
-- Hem de decidir els nivells i dificultat amb teamA, segurament ja ho facin ells
-- Soroll d'un sol enemic
+ - [#142](../issues/142) _Have the opportunity to choose the level of difficulty _ 
+ - [#143](../issues/143) _Sound of only one enemy_ 
+Posible: Choose the difficulty logic of the game with TeamA. 
 
 3. As I user, I want the game to be more interactive.
 - Que hi hagi una historieta per cada nivell que contingui la definicio de que has de fer
