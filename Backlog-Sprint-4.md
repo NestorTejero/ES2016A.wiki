@@ -2,7 +2,7 @@
 Scrum master: Garrido Garrido, Sergio
 
 ### Tasks:
-1 PREQUISITE: Clean up the entire dev branch and make sure you have updated the names of the models and textures.
+PREQUISITE: Clean up the entire dev branch and make sure you have updated the names of the models and textures.
 
 2. Improve the turrets:
    - Make changes to the towers to create an improved new version.
