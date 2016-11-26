@@ -5,7 +5,7 @@ Scrum master: Garrido Garrido, Sergio
 1 PREQUISITE: Clean up the entire dev branch and make sure you have updated the names of the models and textures.
 
 2. Improve the turrets:
-   #Make changes to the towers to create an improved new version.
+   .#Make changes to the towers to create an improved new version.
 3. New troops:
    # Create new enemies for different rounds.
 4. The boss:
