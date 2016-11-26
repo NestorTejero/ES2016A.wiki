@@ -38,8 +38,8 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 ###Tasks:
 
 1. **As a user, I want an homogeneous design of the user interface**
- - [#133](../issues/133) _Settings main menu - Redesign_ 
-- Que tots els botons i tot el disseny tingui la mateixa línia
+ - [#133](../issues/133) _Redesign settings main menu_ 
+ - [#141](../issues/141) _Redesign, menus, botons _ 
 
 
 2. As a user, I want to have some control over the game.
