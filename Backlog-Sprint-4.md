@@ -33,7 +33,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 ### Tasks:
 
 1. Solve all the bugs of implementation before the start of the sprint 4
- - [#131](../issues/131) _Fix bugs Sprint 3_ <br>El trabajo de esta issue se desarrolla en la rama dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
+ - [#131](../issues/131) _Fix bugs Sprint 3_ <br>This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
 
 # TEAM C
 **Scrum master:** Gómez Buisan, Raül
