@@ -32,7 +32,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 ### Tasks:
 
-1. *Solve all the bugs of implementation before the start of the sprint 4*
+1. **Solve all the bugs of implementation before the start of the sprint 4**
 
 
 # TEAM C
