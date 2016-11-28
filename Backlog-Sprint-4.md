@@ -1,4 +1,4 @@
-* 1. # TEAM A
+# TEAM A
 Scrum master: Garrido Garrido, Sergio
 
 ### Tasks:
