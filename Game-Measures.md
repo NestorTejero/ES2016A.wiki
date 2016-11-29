@@ -20,11 +20,11 @@ This page will define measurement guidelines for model and map designers to keep
 |Home Tower     | 6m x 6m x 12m (aprox) |
 |Attack Tower   | 6m x 6m x 10m (aprox) |
 |Enemies        | 2m x 2m x 2m (aprox)  |
-|Enemies (Big)<sup id="a1">[1](#f1)</sup>  | 4m x 4m x 4m (aprox)  |
+|Enemies (Big)<sup>1</sup>  | 4m x 4m x 4m (aprox)  |
 |Projectiles    | Depends (must be visible to the player)    |
 
 Measures are written as width x depth x height
 
 
 
-<b id="f1">1</b> Exception added for bigger enemies (i.e porky). [↩](#a1)
+<b>1</b> Exception added for bigger enemies (i.e porky).
