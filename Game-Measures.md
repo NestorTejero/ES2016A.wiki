@@ -23,6 +23,8 @@ This page will define measurement guidelines for model and map designers to keep
 |Enemies (Big)<sup id="a1">[1](#f1)</sup>  | 4m x 4m x 4m (aprox)  |
 |Projectiles    | Depends (must be visible to the player)    |
 
-<b id="f1">1</b> Exception added for bigger enemies (i.e porky). [↩](#a1)
-
 Measures are written as width x depth x height
+
+
+
+<b id="f1">1</b> Exception added for bigger enemies (i.e porky). [↩](#a1)
