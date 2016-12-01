@@ -43,6 +43,10 @@ Upgrade towers
 Add new projectiles
 Difficulty
 Attack animations, attack
+As a player, I want to recieve some score
+As a developer, I want to improve tower behavior.
+
+As a developer, I want the towers to attack the nearest enemy.
 
 ###Tasks:
 1. Solve all the bugs of implementation before the start of the sprint 4
