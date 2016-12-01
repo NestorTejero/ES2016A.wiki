@@ -30,7 +30,19 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 # TEAM B
 **Scrum master:** Larrea Argudo, Danny + Sergi Díaz Planas
 
-### Tasks:
+## User Stories
+
+1. As a player, I want to 
+2. As a player, I want the enemies to follow less linear, predictive trajectories.
+3. As a player, I want to to add some effects when enemies get hit by a projectile.
+4. As a developer, I want to repair waterfall particle animation.
+
+2.1. As a developer, I want to create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
+
+Upgrade towers
+Add new projectiles
+Difficulty
+
 
 1. Solve all the bugs of implementation before the start of the sprint 4
  - [#131](../issues/131) **Fix bugs Sprint 3** and [#130](../issues/130) **Add the first tower model**<br>
