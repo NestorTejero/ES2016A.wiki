@@ -42,6 +42,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 Upgrade towers
 Add new projectiles
 Difficulty
+Attack animations, attack
 
 ###Tasks:
 1. Solve all the bugs of implementation before the start of the sprint 4
