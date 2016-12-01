@@ -37,7 +37,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
    This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
 
 # TEAM C
-**Scrum master:** Gómez Buisan, Raül
+**Scrum master:** Gómez Buisan, Raül + Llorente Pineda Edgar
 
 ###Tasks:
 
