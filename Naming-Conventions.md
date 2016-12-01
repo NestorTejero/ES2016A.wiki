@@ -7,7 +7,7 @@ Todo personaje tendrá un nombre que seguirá la estructura _tipo-nombre_.
 Por ejemplo:
  * _tower-tanque_
  * _enemy-cavernicola_
-
+ * _enemy-projectile_
 
 ### Modelos
 Los .blend irán en la carpeta _Assets/Models/scr_, con el nombre _tipo-nombre.blend_.
