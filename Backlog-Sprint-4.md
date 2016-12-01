@@ -1,5 +1,5 @@
 # TEAM A
-Scrum master: Garrido Garrido, Sergio
+Scrum master: Garrido Garrido, Sergio + Álvaro Ortega Ortega
 
 ### Tasks:
 PREQUISITE: Clean up the entire dev branch and make sure you have updated the names of the models and textures.
@@ -28,7 +28,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 
 # TEAM B
-**Scrum master:** Larrea Argudo, Danny
+**Scrum master:** Larrea Argudo, Danny + Sergi Díaz Planas
 
 ### Tasks:
 
