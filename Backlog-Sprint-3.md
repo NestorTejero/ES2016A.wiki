@@ -4,7 +4,7 @@ Scrum master: Forteza Ocaña, Nicolas Martin
 ##Sprint 3 Task Backlog
 
 
-### As a programer I want a more organized
+### As a programer I want a more organized project
 
 0. [#104] (../issues/104) Renaming all the files following the [Naming Convention] (.. /wiki/Naming Conventions)
 
