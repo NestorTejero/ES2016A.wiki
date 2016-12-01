@@ -32,19 +32,17 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 ## User Stories
 
-1. As a player, I want a better terrain.
-- 1.1 As a developer, I want to repair waterfall particle animation.
-2. As a player, I want the enemies to follow less linear, predictive trajectories.
-- 2.1. As a developer, I want to create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
-3. As a player, I want to to add some effects when enemies get hit by a projectile.
+1. As a developer, I want to repair waterfall particle animation.
+2. As a developer, I want to create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
+3. As a developer, I want to to add particle effects when enemies get hit by a projectile.
 4. As a player, I want to be able to upgrade towers.
-5. As a player, I want some sort difficulty increasing.
-6. As a player, I want to recieve some score.
+5. As a player, I want the game difficulty to increase after each round.
+6. As a player, I want to recieve a score.
 7. As a developer, I want to improve towers.
-- 7.1. As a developer, I want the towers to target the nearest enemy.
-- 7.2. As a developer, I want the towers to rotate when targeting an enemy.
-- 7.3. As a developer, I want to assign different projectiles to different towers.
-8. As a developer, I want to add attack animations to enemies.
+8. As a developer, I want the towers to target the nearest enemy.
+9. As a developer, I want the towers to rotate when targeting an enemy.
+10. As a developer, I want to assign different projectiles to different towers.
+11. As a developer, I want to add attack animations to enemies.
 
 ###Tasks:
 1. Solve all the bugs of implementation before the start of the sprint 4
