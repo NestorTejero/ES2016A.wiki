@@ -43,7 +43,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 1. **As a user, I want an homogeneous design of the user interface.**
  - [#133](../issues/133) _Redesign settings main menu_ 
- - [#141](../issues/141) _Redesign, menus, botons _ 
+ - [#141](../issues/141) _Redesign, menus, botons_ 
 
 
 2. **As a user, I want to have some control over the game.**
