@@ -46,7 +46,10 @@ Attack animations, attack
 As a player, I want to recieve some score
 As a developer, I want to improve tower behavior.
 
-As a developer, I want the towers to choose which enemy they attack, rather than target the first to appear.
+As a developer, I want the towers to target the nearest enemy.
+As a developer, I want the towers to rotate when targeting an enemy.
+As a developer, I want to assign different projectiles to different towers.
+
 
 ###Tasks:
 1. Solve all the bugs of implementation before the start of the sprint 4
