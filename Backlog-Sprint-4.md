@@ -43,7 +43,7 @@ Upgrade towers
 Add new projectiles
 Difficulty
 
-
+###Tasks:
 1. Solve all the bugs of implementation before the start of the sprint 4
  - [#131](../issues/131) **Fix bugs Sprint 3** and [#130](../issues/130) **Add the first tower model**<br>
    This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
