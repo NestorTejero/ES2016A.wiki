@@ -48,7 +48,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#67](../issues/67) Apply damage at the end of the animation.
 * [#166](../issues/166) Add particle effects when enemies get hit by a projectile.
 
-3.1 **As a developer, I want to visualize the damage suffered by the Columbus tower.
+3.1 **As a developer, I want to visualize the damage suffered by the Columbus tower.**
 * [#172](../issues/172) Associate Columbus tower's appearance to its health points.
 
 4.1 **As a developer, I want to define a score.**
