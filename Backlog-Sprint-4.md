@@ -52,6 +52,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#172](../issues/172) Associate Columbus tower's appearance to its health points.
 
 4.1 **As a developer, I want to define a score.**
+* [#176](../issues/176) "MiniTask" - Enlazar GameOver
 * [#167](../issues/167) Implement score.
 
 6.1. **As a game designer, I want to improve/fix current terrain.**
