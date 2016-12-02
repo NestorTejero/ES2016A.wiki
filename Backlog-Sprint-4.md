@@ -33,37 +33,38 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 ## User Stories
 
 1.1 **As a developer, I want to improve towers.**
-* [#131](../issues/131) Improve tower rotation.
-* [#131](../issues/131) Improve tower targeting.
+* [#161](../issues/161) Improve tower rotation.
+* [#162](../issues/162) Improve tower targeting.
     
 1.2 **As a developer, I want to make towers upgradable.**
-* [#131](../issues/131) Define upgrades.
+* [#163](../issues/163) Define upgrades.
 * [#93](../issues/93) Implement tower upgrade.
 
 1.3 **As a developer, I want to improve enemies.**
-* [#98](../issues/98) Integrate enemy models
-* [#131](../issues/131) Redefine attacking behavior.
-* [#131](../issues/131) Assign attack animations to each enemy prefab.
-* [#66](../issues/66) Add attack speed to enemies synchronized with animation
+* [#98](../issues/98) Integrate enemy models.
+* [#164](../issues/164) Redefine attacking behavior.
+* [#165](../issues/165) Assign attack animations to each enemy prefab.
+* [#66](../issues/66) Add attack speed to enemies synchronized with animation.
 * [#67](../issues/67) Apply damage at the end of the animation.
-* [#131](../issues/131) Add particle effects when enemies get hit by a projectile.
+* [#166](../issues/166) Add particle effects when enemies get hit by a projectile.
 
 4.1 **As a developer, I want to define a score.**
-* [#131](../issues/131) Implement score.
+* [#167](../issues/167) Implement score.
 
 6.1. **As a developer, I want to improve/fix current terrain.**
-* [#131](../issues/131) Repair waterfall particle animation.
-* [#131](../issues/131) Create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
+* [#168](../issues/168) Repair waterfall particle animation.
+* [#169](../issues/169) Create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
 
 6.2. **As a developer, I want the game difficulty yo escalate through playtime.**
 * [#129](../issues/129) Add difficulty levels.
 
 7.1. **As a developer, I want to implement some variety of towers.**
-* [#131](../issues/131) Assign different projectiles to each tower prefab.
+* [#170](../issues/170) Define new projectile prefabs.
+* [#171](../issues/171) Assign different projectiles to each tower prefab.
 * [#97](../issues/97) Integrate new tower models.
 
 ###Tasks:
-1. Solve all the bugs of implementation before the start of the sprint 4
+1. Solve all the bugs of implementation before the start of the sprint 4 
  - [#131](../issues/131) **Fix bugs Sprint 3** and [#130](../issues/130) **Add the first tower model**<br>
    This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
 2. Integrate first tower model [#130](../issues/130).
