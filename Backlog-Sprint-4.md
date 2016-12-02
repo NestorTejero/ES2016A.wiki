@@ -63,11 +63,11 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#171](../issues/171) Assign different projectiles to each tower prefab.
 * [#97](../issues/97) Integrate new tower models.
 
-###Tasks:
-1. Solve all the bugs of implementation before the start of the sprint 4 
+###Pending Tasks:
+1. (DONE) Solve all the bugs of implementation before the start of the sprint 4 
  - [#131](../issues/131) **Fix bugs Sprint 3** and [#130](../issues/130) **Add the first tower model**<br>
    This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
-2. Integrate first tower model [#130](../issues/130).
+2. (DONE) Integrate first tower model [#130](../issues/130).
 
 # TEAM C
 **Scrum master:** Gómez Buisan, Raül + Llorente Pineda Edgar
