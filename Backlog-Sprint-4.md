@@ -57,7 +57,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 ###6.2. As a developer, I want the game difficulty yo escalate through playtime.
 * Redefine round difficuly, make it increasing.
 
-###7.1. As a developer, I want to implement some variety of towers.
+**7.1. As a developer, I want to implement some variety of towers.
 * Assign different projectiles to each tower prefab.
 
 ###Tasks:
