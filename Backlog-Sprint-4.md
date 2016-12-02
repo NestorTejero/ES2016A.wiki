@@ -32,6 +32,11 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 ## User Stories
 
+####1.1 As a developer, I want to improve towers.
+####1.2 As a developer, I want to make towers upgradable.
+####4.1 As a developer, I want to define a score.
+####6.1. As a developer, I want to improve/fix current terrain.
+ 
 1. As a developer, I want to repair waterfall particle animation.
 2. As a developer, I want to create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
 3. As a developer, I want to to add particle effects when enemies get hit by a projectile.
