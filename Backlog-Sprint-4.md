@@ -32,26 +32,33 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 ## User Stories
 
-1.1 As a developer, I want to improve towers.
+###1.1 As a developer, I want to improve towers.
 * Improve tower rotation.
 * Improve tower targeting.
-* Assign different projectiles to each tower prefab.
     
-1.2 As a developer, I want to make towers upgradable.
+###1.2 As a developer, I want to make towers upgradable.
 * Define upgrades.
 * Implement tower upgrade.
 
-4.1 As a developer, I want to define a score.
+###1.3 As a developer, I want enemies to attack player's home tower.
+* Implement enemies attacking home, rather that charging suicidally.
+* Assign attack animations to each enemy prefab.
+
+###1.4 As a developer, I want to make ot visible when an enemy is being hit.
+* Add particle effects when enemies get hit by a projectile.
+
+###4.1 As a developer, I want to define a score.
 * Implement score.
 
-6.1. As a developer, I want to improve/fix current terrain.
+###6.1. As a developer, I want to improve/fix current terrain.
 * Repair waterfall particle animation.
 * Create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
- 
-As a developer, I want to to add particle effects when enemies get hit by a projectile.
-As a player, I want the game difficulty to increase after each round.
-As a developer, I want to improve towers.
-As a developer, I want to add attack animations to enemies.
+
+###6.2. As a developer, I want the game difficulty yo escalate through playtime.
+* Redefine round difficuly, make it increasing.
+
+###7.1. As a developer, I want to implement some variety of towers.
+* Assign different projectiles to each tower prefab.
 
 ###Tasks:
 1. Solve all the bugs of implementation before the start of the sprint 4
