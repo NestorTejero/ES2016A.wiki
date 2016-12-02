@@ -54,7 +54,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 4.1 **As a developer, I want to define a score.**
 * [#167](../issues/167) Implement score.
 
-6.1. **As a developer, I want to improve/fix current terrain.**
+6.1. **As a game designer, I want to improve/fix current terrain.**
 * [#168](../issues/168) Repair waterfall particle animation.
 * [#169](../issues/169) Create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
 
@@ -71,6 +71,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
  - [#131](../issues/131) **Fix bugs Sprint 3** and [#130](../issues/130) **Add the first tower model**<br>
    This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
 2. (DONE) Integrate first tower model [#130](../issues/130).
+3. Demo doesn't work (timer never starts) [#174](../issues/174).
 
 # TEAM C
 **Scrum master:** Gómez Buisan, Raül + Llorente Pineda Edgar
