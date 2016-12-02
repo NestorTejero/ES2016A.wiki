@@ -38,8 +38,8 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
     - Assign different projectiles to each tower prefab.
     
 1.2 As a developer, I want to make towers upgradable.
-    - Define upgrades.
-    - Implement tower upgrade.
+    * Define upgrades.
+    * Implement tower upgrade.
 
 4.1 As a developer, I want to define a score.
     - Implement score.
