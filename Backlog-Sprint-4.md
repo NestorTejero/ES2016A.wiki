@@ -33,20 +33,20 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 ## User Stories
 
 1.1 As a developer, I want to improve towers.
-    - Improve tower rotation.
-    - Improve tower targeting.
-    - Assign different projectiles to each tower prefab.
+* Improve tower rotation.
+* Improve tower targeting.
+* Assign different projectiles to each tower prefab.
     
 1.2 As a developer, I want to make towers upgradable.
-    * Define upgrades.
-    * Implement tower upgrade.
+* Define upgrades.
+* Implement tower upgrade.
 
 4.1 As a developer, I want to define a score.
-    - Implement score.
+* Implement score.
 
 6.1. As a developer, I want to improve/fix current terrain.
-     - Repair waterfall particle animation.
-     - Create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
+* Repair waterfall particle animation.
+* Create some obstacles so that enemy trajectories are less linear (Ruins, rocks...).
  
 As a developer, I want to to add particle effects when enemies get hit by a projectile.
 As a player, I want the game difficulty to increase after each round.
