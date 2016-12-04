@@ -15,14 +15,14 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#136](../issues/136) Create a final boss.
 * [#139](../issues/139) Create new projectiles.
 
-3 **As a designer, I want to create visual effects for the map, like a coin on the spot of an enemy's death for a brief time, or a blood texture:**
+3 - **As a designer, I want to create visual effects for the map, like a coin on the spot of an enemy's death for a brief time, or a blood texture:**
 * [#137](../issues/137) Animation for the death of enemies.
 * [#140](../issues/140) Create blood texture.
 
-4 **As a designer, I want to create a short animated movie on the start of the game:**
+4 - **As a designer, I want to create a short animated movie on the start of the game:**
 * [#138](../issues/134) Initial presentation.
 
-5 **As a designer, I want to fix the issues found when importing the models to unity:**
+5 - **As a designer, I want to fix the issues found when importing the models to unity:**
 * [#160](../issues/160) Change character rotations.
 * [#115](../issues/115) Create ambient occlusion texture map.
 
