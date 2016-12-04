@@ -5,12 +5,12 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 
 ## User stories:
 
-1 **As a designer, I want to make the according changes to fit the turrets and enemy units improvements:**
+1 - **As a designer, I want to make the according changes to fit the turrets and enemy units improvements:**
 * [#134](../issues/134) Improve the turrets.
 * [#155](../issues/155) Improve an enemy.
 
 
-2 **As a designer, I want to create new enemy units to increase the diversity on the different rounds:**
+2 - **As a designer, I want to create new enemy units to increase the diversity on the different rounds:**
 * [#135](../issues/135) Create new enemies.
 * [#136](../issues/136) Create a final boss.
 * [#139](../issues/139) Create new projectiles.
