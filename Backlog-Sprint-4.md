@@ -4,27 +4,26 @@ Scrum master: Garrido Garrido, Sergio + Álvaro Ortega Ortega
 ### Tasks:
 PREQUISITE: Clean up the entire dev branch and make sure you have updated the names of the models and textures.
 
-2. Improve the turrets:
-   - Make changes to the towers to create an improved new version.
+2. **As a designer, I want to make the according changes to fit the turrets and enemy units improvements:**
+* [#134](../issues/134) Improve the turrets.
+* [#155](../issues/155) Improve an enemy.
 
-3. Improve the enemies:
-   - Make improvements on enemies.
 
-3. New troops:
-   - Create new enemies for different rounds.
+3. **As a designer, I want to create new enemy units to increase the diversity on the different rounds:**
+* [#135](../issues/135) Create new enemies.
+* [#136](../issues/136) Create a final boss.
+* [#139](../issues/139) Create new projectiles.
 
-4. The boss:
-   - Creation of an final boss for the last round.
+4. **As a designer, I want to create visual effects for the map, like a coin on the spot of an enemy's death for a brief time, or a blood texture.
+* [#137](../issues/137) Animation for the death of enemies.
+* [#140](../issues/140) Create blood texture.
 
-5. Animation for the death of enemies:
-   - Creation of a coin to replace the enemy.
+5. ** As a designer, I want to create a short animated movie on the start of the game:**
+* [#138](../issues/134) Initial presentation.
 
-6. Presentation:
-   - Create an animated presentation for the beginning of the game.
-
-7. Creation of new projectiles.
-
-8. Create a blood texture.
+6. ** As a designer, I want to fix the issues found when importing the models to unity:**
+* [#160](../issues/160) Change character rotations.
+* [#115](../issues/115) Create ambient occlusion texture map.
 
 
 # TEAM B
