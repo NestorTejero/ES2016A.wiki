@@ -1,8 +1,9 @@
 # TEAM A
 Scrum master: Garrido Garrido, Sergio + Álvaro Ortega Ortega
 
-### Tasks:
 PREQUISITE: Clean up the entire dev branch and make sure you have updated the names of the models and textures.
+
+## User stories:
 
 1. **As a designer, I want to make the according changes to fit the turrets and enemy units improvements:**
 * [#134](../issues/134) Improve the turrets.
