@@ -30,3 +30,13 @@ Ejemplos:
  * _/Assets/Resources/Textures/Buildings/tower-tanque.png_
  * _/Assets/Resources/Sounds/Enemies/enemy-cavernicola.mp3_
 
+## Convención de Nombramiento de Ramas
+
+Para poder navegar mejor por las diferentes ramas creadas para las issues, sería interesante que todo el mundo use la misma nomenclatura:
+
+dev_IssueNumero      donde Numero = numero de la issue
+
+Ejemplos:
+* dev_Issue74
+* dev_Issue122
+* dev_Issue167
