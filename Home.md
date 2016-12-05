@@ -16,6 +16,7 @@ Let's make the Estàtua de Colon de la UB be the tower to defense!
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
+* [Guia - Descarregar el projecte d'un pull request sense branca](https://github.com/NestorTejero/ES2016A/wiki/How-can-I-download-a-pull-request-for-an-issue-that-does-not-have-its-own-branch%3F)
 
 ### Best practices
 - [Git commit messages](https://wiki.openstack.org/wiki/GitCommitMessages)
