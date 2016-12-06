@@ -43,9 +43,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 1.3 **As a developer, I want to improve enemies.**
 * [#98](../issues/98) Integrate enemy models.
 * [#164](../issues/164) Redefine attacking behavior.
-* [#165](../issues/165) Assign attack animations to each enemy prefab.
-* [#66](../issues/66) Add attack speed to enemies synchronized with animation.
-* [#67](../issues/67) Apply damage at the end of the animation.
+* [#181](../issues/181) Integrate distinctive attack animations.
 * [#166](../issues/166) Add particle effects when enemies get hit by a projectile.
 
 3.1 **As a developer, I want to visualize the damage suffered by the Columbus tower.**
