@@ -65,6 +65,8 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#171](../issues/171) Assign different projectiles to each tower prefab.
 * [#97](../issues/97) Integrate new tower models.
 
+8.1. **As a developer, I want to define the state of pause.**
+
 ###Pending Tasks:
 1. (DONE) Solve all the bugs of implementation before the start of the sprint 4 
  - [#131](../issues/131) **Fix bugs Sprint 3** and [#130](../issues/130) **Add the first tower model**<br>
