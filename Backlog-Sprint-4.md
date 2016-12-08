@@ -66,7 +66,8 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#97](../issues/97) Integrate new tower models.
 
 8.1. **As a developer, I want to define the state of pause.**
-* [#187](../issues/187) Lock the lower HUD in the paused state.
+* [#187](../issues/187) Lock the lower HUD in the paused state. <br>
+  **Moreover**: The sell or upgrade towers options are lock in the paused state.
 
 ###Pending Tasks:
 1. (DONE) Solve all the bugs of implementation before the start of the sprint 4 
