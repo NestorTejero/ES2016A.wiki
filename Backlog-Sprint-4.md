@@ -75,7 +75,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
    This issue is develop in the branch dev_FixBugs: https://github.com/NestorTejero/ES2016A/tree/dev_FixBugs
 2. (DONE) Integrate first tower model [#130](../issues/130).
 3. (DONE) Demo doesn't work (timer never starts) [#174](../issues/174).
-4. (TODO) Balance the game [#191](../issues/191).
+4. (TODO) Balance the game [#191](../issues/191). 
 
 # TEAM C
 **Scrum master:** Gómez Buisan, Raül + Llorente Pineda Edgar
