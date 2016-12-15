@@ -16,3 +16,7 @@ Sprint 3:
 Sprint 4:
 - [20161124 - Nov 24](20161124)
 - [20161201 - Dec 1](20161201)
+
+Sprint 5:
+- [20161215 - Dec 15](20161215)
+- [20161221 - Dec 21](20161221) - **Wednesday** everbody together at Theory Class
