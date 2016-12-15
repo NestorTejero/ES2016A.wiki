@@ -96,6 +96,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 3. **As I user, I want the game to be more interactive.**
  - [#145](../issues/145) _Redesign GameOver_ 
  - [#146](../issues/146) _Dynamic background of main menu_ 
+ - [#193](../issues/193)  _Design animations or others_
 
 
 4. **Inner Issue (this is a inner team issue, it doesn't need to have a user story):**
