@@ -10,32 +10,32 @@ Scrum master: Gonzalez Fernandez Marc
 ###**High priority:**
 
 1.1 **As a developer, I want to improve enemies.**
-* [#??](../issues/??) Integrate enemy models.
+* [#238](../issues/238) Integrate enemy models.
 
 3.1 **As a player, I want to visualize the damage suffered by the Columbus tower.**
 * [#172](../issues/172) Associate Columbus tower's appearance to its health points.
 
 3.2 **As a developer, I want to improve towers.**
-* [#??](../issues/??) Change tower texture or model on upgrade.
+* [#240](../issues/240) Change tower texture or model on upgrade.
 
 7.1 **As a developer, I want to balance the game.**
 
-_**Prerequesite: [#??](../issues/??) Integrate enemy models**_
-* [#??](../issues/??) Game balance.
+_**Prerequesite: [#238](../issues/238) Integrate enemy models**_
+* [#241](../issues/241) Game balance.
 
 
 ###**Low priority:**
 
 3.2 **As a developer, I want to improve towers.**
-* [#??](../issues/??) Improve tower aim.
+* [#242](../issues/242) Improve tower aim.
 
 3.3 **As a player, I want to build walls.**
-* [#??](../issues/??) Design a wall model.
-* [#??](../issues/??) Implement wall rotation (mousewheel).
-* [#??](../issues/??) Create a new button in the HUD.
+* [#243](../issues/243) Design a wall model.
+* [#244](../issues/244) Implement wall rotation (mousewheel).
+* [#245](../issues/245) Create a new button in the HUD.
 
 4.1 **As a designer, I want to improve some buttons.**
-* [#??](../issues/??) Improve upgrade and sell buttons.
+* [#246](../issues/246) Improve upgrade and sell buttons.
 
 ###**Fix bugs:**
 * [#??](../issues/??) Hello World!
