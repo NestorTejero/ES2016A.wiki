@@ -1,8 +1,8 @@
 # TEAM A
-Scrum master: 
+Scrum master: González Alén Víctor Manuel
 
 # TEAM B
-Scrum master: 
+Scrum master: Gonzalez Fernandez Marc
 
 # TEAM C
 Scrum master: 
