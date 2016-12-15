@@ -31,7 +31,7 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 
 3.3 **As a player, I want to build walls.**
 * [#243](../issues/243) Design a wall model.
-* [#244](../issues/244) Implement wall rotation (mousewheel).
+* [#244](../issues/244) Implement Tower rotation while placing.
 * [#245](../issues/245) Create a new button in the HUD.
 
 3.4 **As a player, I want to resize towers.**
