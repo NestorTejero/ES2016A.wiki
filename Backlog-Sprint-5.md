@@ -34,7 +34,7 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 * [#244](../issues/244) Implement wall rotation (mousewheel).
 * [#245](../issues/245) Create a new button in the HUD.
 
-3.4 **As a player, I want to resize towers
+3.4 **As a player, I want to resize towers.**
 * [#249](../issues/249) Resize Towers in relation to home
 
 4.1 **As a designer, I want to improve some buttons.**
