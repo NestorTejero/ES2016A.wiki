@@ -27,6 +27,10 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 
 ###**Low priority:**
 
+1.1 **As a developer, I want to improve enemies.**
+* [#257](../issues/257) Integrate blood texture when the enemy dies.
+* [#258](../issues/258) Review enemy prefabs (colliders, navmeshes).
+
 3.2 **As a developer, I want to improve towers.**
 * [#242](../issues/242) Improve tower aim.
 
