@@ -37,7 +37,7 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 3.3 **As a player, I want to build walls.**
 * [#243](../issues/243) Design a wall model.
 * [#244](../issues/244) Implement Tower rotation while placing.
-* [#245](../issues/245) Create a new button in the HUD.
+* [#245](../issues/245) Create a button for the Wall in the HUD.
 * [#268](../issues/268) Implement wall logic.
 
 3.4 **As a player, I want to resize towers.**
@@ -46,6 +46,8 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 4.1 **As a designer, I want to improve some buttons.**
 * [#246](../issues/246) Improve upgrade and sell buttons.
 
+10.1 **As a designer, I want improve unplayable terrain.**
+* [#263](../issues/263) Add low-poly Terrain around play area.
 ###**Fix bugs:**
 * [#??](../issues/??) Hello World!
 
