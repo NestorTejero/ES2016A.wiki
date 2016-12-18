@@ -48,6 +48,7 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 
 10.1 **As a designer, I want to improve unplayable terrain.**
 * [#263](../issues/263) Add low-poly Terrain around play area.
+
 ###**Fix bugs:**
 * [#??](../issues/??) Hello World!
 
