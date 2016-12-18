@@ -40,7 +40,7 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 * [#245](../issues/245) Create a button for the Wall in the HUD.
 * [#268](../issues/268) Implement wall logic.
 
-3.4 **As a player, I want to resize towers.**
+3.4 **As a designer, I want to resize towers.**
 * [#249](../issues/249) Resize Towers in relation to home
 
 4.1 **As a designer, I want to improve some buttons.**
