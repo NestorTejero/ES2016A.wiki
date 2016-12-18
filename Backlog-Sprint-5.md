@@ -54,3 +54,13 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 
 # TEAM C
 Scrum master: 
+
+###Tasks:
+
+1. **As a user, I want an homogeneous design of the user interface.**
+ - [#253](../issues/253) _Fixing mainMenu: animated part and mute_ - @raulgb
+
+2. **As a user, I want to have some control over the game.**
+
+3. **As I user, I want the game to be more interactive.**
+ - [#255](../issues/255) _Integrate video after start_ - @raulgb
