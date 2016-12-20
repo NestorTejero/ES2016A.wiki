@@ -16,8 +16,10 @@ Scrum master: Gonzalez Fernandez Marc
 * [#172](../issues/172) Associate Columbus tower's appearance to its health points.
     * [#250](../issues/250) Integrate new Columbus tower models.
 
-3.2 **As a developer, I want to improve towers.**
+3.2 **As a Player, I want to Upgrade Turrets and watch them change.**
 * [#240](../issues/240) Change tower texture or model on upgrade.
+* [#291](../issues/291) Integrate Upgrades for Tank Tower #291
+* [#292](../issues/292) Integrate Upgrades for Plane Turret #292
 
 7.1 **As a developer, I want to balance the game.**
 
