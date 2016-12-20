@@ -2,6 +2,7 @@
 Scrum master: González Alén Víctor Manuel
 
 1 **As a developer/designer/player , I would like to differentiate the levels of the towers.**
+
 2 **As a designer, I want to create a short animated movie on the start of the game:**
 * [#138](../issues/134) Initial presentation.
 
