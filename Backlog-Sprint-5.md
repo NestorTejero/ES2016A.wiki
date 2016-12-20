@@ -11,6 +11,10 @@ Scrum master: González Alén Víctor Manuel
 * [#138](../issues/134) Initial presentation.
 
 3 **As a designer, I want to fix the issues found when importing the models to unity:**
+* [#136](../issues/136) Create a final boss.
+* [#247](../issues/247) Cavernicola con Maza.
+* [#231](../issues/231) Orientar Modelo Porky correctamente.
+* [#232](../issues/232)Revisar Torre Colon.
 
 4 **As a designer, I want to fix the issues on models' animation to unity:**
 
