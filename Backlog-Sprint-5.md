@@ -4,8 +4,11 @@ Scrum master: González Alén Víctor Manuel
 1 **As a developer/designer/player , I would like to differentiate the levels of the towers.**
 2 **As a designer, I want to create a short animated movie on the start of the game:**
 * [#138](../issues/134) Initial presentation.
+
 3 **As a designer, I want to fix the issues found when importing the models to unity:**
+
 4 **As a designer, I want to fix the issues on models' animation to unity:**
+
 5 **As a designer, I want to create visual effects for the map, like a coin on the spot of an enemy's death for a brief time, or a blood texture:**
 
 
