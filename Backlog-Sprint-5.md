@@ -2,6 +2,10 @@
 Scrum master: González Alén Víctor Manuel
 
 1 **As a developer/designer/player , I would like to differentiate the levels of the towers.**
+* [#237](../issues/237) Torre de piedra Upgrade.
+* [#239](../issues/239) Avion upgrade.
+* [#236](../issues/236) Tanque upgrade.
+
 
 2 **As a designer, I want to create a short animated movie on the start of the game:**
 * [#138](../issues/134) Initial presentation.
