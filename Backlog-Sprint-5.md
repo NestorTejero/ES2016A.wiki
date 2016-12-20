@@ -8,17 +8,22 @@ Scrum master: González Alén Víctor Manuel
 
 
 2 **As a designer, I want to create a short animated movie on the start of the game:**
-* [#138](../issues/134) Initial presentation.
+* [#138](../issues/138) Initial presentation.
 
 3 **As a designer, I want to fix the issues found when importing the models to unity:**
 * [#136](../issues/136) Create a final boss.
 * [#247](../issues/247) Cavernicola con Maza.
 * [#231](../issues/231) Orientar Modelo Porky correctamente.
-* [#232](../issues/232)Revisar Torre Colon.
+* [#232](../issues/232) Revisar Torre Colon.
+* [#248](../issues/248) Baby cavernicola.
+
 
 4 **As a designer, I want to fix the issues on models' animation to unity:**
+* [#266](../issues/266) Animacion tower-Piedra.
 
-5 **As a designer, I want to create visual effects for the map, like a coin on the spot of an enemy's death for a brief time, or a blood texture:**
+5 **As a designer, I want to improve visual effects for the map, like a blood texture:**
+* [#233](../issues/233) Baby cavernicola.
+
 
 
 # TEAM B
