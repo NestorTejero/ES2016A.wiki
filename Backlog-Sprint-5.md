@@ -92,11 +92,11 @@ Scrum master: Edgar Llorente Pineda
 ###Tasks:
 
 1. **As a user, I want an homogeneous design of the user interface.**
- - [#253](../issues/253) _Fixing mainMenu: animated part and mute_ - @raulgb
+ - [#253](../issues/253) _Fixing mainMenu: animated part and mute_ - @raulgb -1h
  - [#254](../issues/254) _Videogame WEB_
 
 2. **As a user, I want to have some control over the game.**
 
 3. **As I user, I want the game to be more interactive.**
- - [#255](../issues/255) _Integrate video after start_ - @raulgb
+ - [#255](../issues/255) _Integrate video after start_ - @raulgb - 3h
  - [#144](../issues/144) _A little story for each level_
