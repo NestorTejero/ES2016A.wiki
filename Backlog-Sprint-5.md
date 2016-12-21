@@ -35,20 +35,21 @@ Scrum master: Gonzalez Fernandez Marc
 ###**High priority:**
 
 1.1 **As a developer, I want to improve enemies.**
-* [#238](../issues/238) Integrate enemy models.
+* [#238](../issues/238) Integrate kid model.
+* [#297](../issues/297) Integrate Boss Model and create Prefab
 
 3.1 **As a player, I want to visualize the damage suffered by the Columbus tower.**
-* [#172](../issues/172) Associate Columbus tower's appearance to its health points.
+* [#172](../issues/172) Associate Columbus tower's appearance with damage suffered
     * [#250](../issues/250) Integrate new Columbus tower models.
 
 3.2 **As a Player, I want to Upgrade Turrets and watch them change.**
 * [#240](../issues/240) Change tower texture or model on upgrade.
-* [#291](../issues/291) Integrate Upgrades for Tank Tower #291
-* [#292](../issues/292) Integrate Upgrades for Plane Turret #292
+* [#291](../issues/291) Integrate Upgrades for Tank Tower
+* [#292](../issues/292) Integrate Upgrades for Plane Turret
 
 7.1 **As a developer, I want to balance the game.**
 
-_**Prerequesite: [#238](../issues/238) Integrate enemy models**_
+_**Prerequesite: [#238](../issues/238) Integrate kid model.**_
 * [#241](../issues/241) Game balance.
 
 
@@ -59,13 +60,14 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 * [#258](../issues/258) Review enemy prefabs (colliders, navmeshes).
 
 3.2 **As a developer, I want to improve towers.**
-* [#242](../issues/242) Improve tower aim.
+* [#242](../issues/242) Improve Tower projectile precision
 
 3.3 **As a player, I want to build walls.**
 * [#243](../issues/243) Design a wall model.
 * [#244](../issues/244) Implement Tower rotation while placing.
 * [#245](../issues/245) Create a button for the Wall in the HUD.
 * [#268](../issues/268) Implement wall logic.
+* [#299](../issues/299) New Wall model
 
 3.4 **As a designer, I want to resize towers.**
 * [#249](../issues/249) Resize Towers in relation to home
@@ -77,7 +79,12 @@ _**Prerequesite: [#238](../issues/238) Integrate enemy models**_
 * [#263](../issues/263) Add low-poly Terrain around play area.
 
 ###**Fix bugs:**
-* [#??](../issues/??) Hello World!
+* [#282](../issues/282) Fix bug with tower interface
+* [#284](../issues/284) Fix range displayed when placing tower
+
+###**Extra:**
+* [#303](../issues/303) Make some video GamePlays
+
 
 # TEAM C
 Scrum master: 
