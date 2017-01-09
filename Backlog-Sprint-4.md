@@ -20,7 +20,7 @@ PREQUISITE: Clean up the entire dev branch and make sure you have updated the na
 * [#140](../issues/140) Create blood texture.
 
 4 - **As a designer, I want to create a short animated movie on the start of the game:**
-* [#138](../issues/134) Initial presentation.
+* [#138](../issues/138) Initial presentation.
 
 5 - **As a designer, I want to fix the issues found when importing the models to unity:**
 * [#160](../issues/160) Change character rotations.
